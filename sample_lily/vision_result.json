@@ -1,0 +1,424 @@
+{
+  "scene_type": "landscape",
+  "scene_summary": "A close-up view of lily of the valley flowers with green leaves in a natural setting.",
+  "description": "This image features delicate white lily of the valley flowers hanging from slender green stems, surrounded by vibrant green leaves. The flowers have a bell-like shape with subtle petal details, and some buds are still closed. The background is softly blurred, emphasizing the sharpness and clarity of the foreground elements.",
+  "canvas": {
+    "width": 512,
+    "height": 512
+  },
+  "global_style": {
+    "color_style": "realistic",
+    "lighting": "soft",
+    "background": "complex",
+    "canvas_color": "#ffffff",
+    "background_color": "#e8f5e9"
+  },
+  "objects": [
+    {
+      "id": "flower_bell_1",
+      "name": "main flower bell",
+      "semantic_type": "detail",
+      "detail_stage": 5,
+      "bbox": [
+        0.34,
+        0.46,
+        0.47,
+        0.58
+      ],
+      "approx_bbox": [
+        0.34,
+        0.46,
+        0.47,
+        0.58
+      ],
+      "area_ratio": 0.02,
+      "importance": 0.8,
+      "visual_complexity": 0.9,
+      "description": "The main white bell-shaped flower, showing fine petal texture and slight shadowing to give depth.",
+      "dominant_color": "#ffffff",
+      "color_palette": [
+        "#ffffff",
+        "#f0f0f0",
+        "#e0e0e0"
+      ],
+      "color_strategy": {
+        "base": "#ffffff",
+        "shadow": "#f0f0f0",
+        "highlight": "#ffffff",
+        "texture": "#e0e0e0"
+      },
+      "suggested_primitives": [
+        {
+          "type": "path",
+          "priority": 1.0
+        }
+      ],
+      "patch_plan": {
+        "base_patches": 1,
+        "detail_patches": 2,
+        "texture_patches": 1
+      },
+      "optimization_hint": {
+        "freeze_after_stage": false,
+        "allow_large_deformation": false,
+        "max_move_ratio": 0.05
+      }
+    },
+    {
+      "id": "flower_bell_2",
+      "name": "secondary flower bell",
+      "semantic_type": "detail",
+      "detail_stage": 5,
+      "bbox": [
+        0.48,
+        0.58,
+        0.61,
+        0.71
+      ],
+      "approx_bbox": [
+        0.48,
+        0.58,
+        0.61,
+        0.71
+      ],
+      "area_ratio": 0.02,
+      "importance": 0.75,
+      "visual_complexity": 0.9,
+      "description": "Another prominent white flower bell, slightly smaller than the main one, with similar petal structure and shading.",
+      "dominant_color": "#ffffff",
+      "color_palette": [
+        "#ffffff",
+        "#f0f0f0",
+        "#e0e0e0"
+      ],
+      "color_strategy": {
+        "base": "#ffffff",
+        "shadow": "#f0f0f0",
+        "highlight": "#ffffff",
+        "texture": "#e0e0e0"
+      },
+      "suggested_primitives": [
+        {
+          "type": "path",
+          "priority": 1.0
+        }
+      ],
+      "patch_plan": {
+        "base_patches": 1,
+        "detail_patches": 2,
+        "texture_patches": 1
+      },
+      "optimization_hint": {
+        "freeze_after_stage": false,
+        "allow_large_deformation": false,
+        "max_move_ratio": 0.05
+      }
+    },
+    {
+      "id": "flower_bud_1",
+      "name": "closed flower bud",
+      "semantic_type": "detail",
+      "detail_stage": 4,
+      "bbox": [
+        0.27,
+        0.38,
+        0.36,
+        0.47
+      ],
+      "approx_bbox": [
+        0.27,
+        0.38,
+        0.36,
+        0.47
+      ],
+      "area_ratio": 0.01,
+      "importance": 0.6,
+      "visual_complexity": 0.7,
+      "description": "A small, unopened greenish-white flower bud on a stem.",
+      "dominant_color": "#d0e0d0",
+      "color_palette": [
+        "#d0e0d0",
+        "#b0c0b0",
+        "#a0b0a0",
+        "#e0e8e0"
+      ],
+      "color_strategy": {
+        "base": "#d0e0d0",
+        "shadow": "#b0c0b0",
+        "highlight": "#e0e8e0",
+        "texture": "#a0b0a0"
+      },
+      "suggested_primitives": [
+        {
+          "type": "ellipse",
+          "priority": 1.0
+        }
+      ],
+      "patch_plan": {
+        "base_patches": 1,
+        "detail_patches": 1,
+        "texture_patches": 0
+      },
+      "optimization_hint": {
+        "freeze_after_stage": false,
+        "allow_large_deformation": false,
+        "max_move_ratio": 0.05
+      }
+    },
+    {
+      "id": "leaf_large_1",
+      "name": "large green leaf",
+      "semantic_type": "background",
+      "detail_stage": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        0.5,
+        0.45
+      ],
+      "approx_bbox": [
+        0.0,
+        0.0,
+        0.5,
+        0.45
+      ],
+      "area_ratio": 0.2,
+      "importance": 0.9,
+      "visual_complexity": 0.6,
+      "description": "A large, vibrant green leaf occupying the upper left portion of the image, providing a strong contrast to the white flowers.",
+      "dominant_color": "#2e7d32",
+      "color_palette": [
+        "#2e7d32",
+        "#4caf50",
+        "#1b5e20",
+        "#388e3c"
+      ],
+      "color_strategy": {
+        "base": "#2e7d32",
+        "shadow": "#1b5e20",
+        "highlight": "#4caf50",
+        "texture": "#388e3c"
+      },
+      "suggested_primitives": [
+        {
+          "type": "path",
+          "priority": 1.0
+        }
+      ],
+      "patch_plan": {
+        "base_patches": 1,
+        "detail_patches": 0,
+        "texture_patches": 1
+      },
+      "optimization_hint": {
+        "freeze_after_stage": false,
+        "allow_large_deformation": false,
+        "max_move_ratio": 0.05
+      }
+    },
+    {
+      "id": "leaf_large_2",
+      "name": "secondary large green leaf",
+      "semantic_type": "background",
+      "detail_stage": 2,
+      "bbox": [
+        0.35,
+        0.55,
+        1.0,
+        0.95
+      ],
+      "approx_bbox": [
+        0.35,
+        0.55,
+        1.0,
+        0.95
+      ],
+      "area_ratio": 0.25,
+      "importance": 0.85,
+      "visual_complexity": 0.6,
+      "description": "A large green leaf in the lower right, partially framing the flowers and adding depth to the composition.",
+      "dominant_color": "#2e7d32",
+      "color_palette": [
+        "#2e7d32",
+        "#4caf50",
+        "#1b5e20",
+        "#388e3c"
+      ],
+      "color_strategy": {
+        "base": "#2e7d32",
+        "shadow": "#1b5e20",
+        "highlight": "#4caf50",
+        "texture": "#388e3c"
+      },
+      "suggested_primitives": [
+        {
+          "type": "path",
+          "priority": 1.0
+        }
+      ],
+      "patch_plan": {
+        "base_patches": 1,
+        "detail_patches": 0,
+        "texture_patches": 1
+      },
+      "optimization_hint": {
+        "freeze_after_stage": false,
+        "allow_large_deformation": false,
+        "max_move_ratio": 0.05
+      }
+    },
+    {
+      "id": "stem_main",
+      "name": "main flower stem",
+      "semantic_type": "detail",
+      "detail_stage": 3,
+      "bbox": [
+        0.33,
+        0.3,
+        0.65,
+        0.75
+      ],
+      "approx_bbox": [
+        0.33,
+        0.3,
+        0.65,
+        0.75
+      ],
+      "area_ratio": 0.05,
+      "importance": 0.7,
+      "visual_complexity": 0.7,
+      "description": "The central green stem supporting the main flower bells, with a smooth texture and slight curvature.",
+      "dominant_color": "#4caf50",
+      "color_palette": [
+        "#4caf50",
+        "#2e7d32",
+        "#66bb6a",
+        "#388e3c"
+      ],
+      "color_strategy": {
+        "base": "#4caf50",
+        "shadow": "#2e7d32",
+        "highlight": "#66bb6a",
+        "texture": "#388e3c"
+      },
+      "suggested_primitives": [
+        {
+          "type": "path",
+          "priority": 1.0
+        }
+      ],
+      "patch_plan": {
+        "base_patches": 1,
+        "detail_patches": 1,
+        "texture_patches": 1
+      },
+      "optimization_hint": {
+        "freeze_after_stage": false,
+        "allow_large_deformation": false,
+        "max_move_ratio": 0.05
+      }
+    },
+    {
+      "id": "background_blur",
+      "name": "blurred green background",
+      "semantic_type": "background",
+      "detail_stage": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "approx_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "area_ratio": 0.5,
+      "importance": 0.5,
+      "visual_complexity": 0.3,
+      "description": "A soft-focus background of green foliage, creating depth and isolating the main subject.",
+      "dominant_color": "#a5d6a7",
+      "color_palette": [
+        "#a5d6a7",
+        "#81c784",
+        "#66bb6a",
+        "#90ee90"
+      ],
+      "color_strategy": {
+        "base": "#a5d6a7",
+        "shadow": "#81c784",
+        "highlight": "#66bb6a",
+        "texture": "#90ee90"
+      },
+      "suggested_primitives": [
+        {
+          "type": "rect",
+          "priority": 1.0
+        }
+      ],
+      "patch_plan": {
+        "base_patches": 1,
+        "detail_patches": 0,
+        "texture_patches": 0
+      },
+      "optimization_hint": {
+        "freeze_after_stage": true,
+        "allow_large_deformation": false,
+        "max_move_ratio": 0.05
+      }
+    }
+  ],
+  "stages": [
+    {
+      "stage": 1,
+      "name": "large composition",
+      "goal": "draw large silhouettes and large color blocks for leaves and background.",
+      "target_regions": [
+        "leaf_large_1",
+        "leaf_large_2",
+        "background_blur"
+      ],
+      "primitive_budget": 5
+    },
+    {
+      "stage": 2,
+      "name": "main structure",
+      "goal": "add main flower stems and basic shapes of flowers.",
+      "target_regions": [
+        "stem_main"
+      ],
+      "primitive_budget": 3
+    },
+    {
+      "stage": 3,
+      "name": "medium details",
+      "goal": "refine flower stems and add secondary flower buds.",
+      "target_regions": [
+        "flower_bud_1"
+      ],
+      "primitive_budget": 2
+    },
+    {
+      "stage": 4,
+      "name": "fine details",
+      "goal": "add shadows, highlights, and textures to flowers and leaves.",
+      "target_regions": [
+        "flower_bell_1",
+        "flower_bell_2"
+      ],
+      "primitive_budget": 4
+    },
+    {
+      "stage": 5,
+      "name": "final touches",
+      "goal": "enhance realism with fine petal details and subtle color variations.",
+      "target_regions": [],
+      "primitive_budget": 2
+    }
+  ],
+  "constraints": {},
+  "main_subjects": [],
+  "regions": []
+}

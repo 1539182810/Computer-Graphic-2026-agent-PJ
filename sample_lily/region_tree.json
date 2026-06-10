@@ -1,0 +1,1219 @@
+{
+  "scene_summary": "A close-up view of lily of the valley flowers with green leaves in a natural setting.",
+  "global_style": {
+    "color_style": "realistic",
+    "lighting": "soft",
+    "background": "complex",
+    "canvas_color": "#ffffff",
+    "background_color": "#e8f5e9"
+  },
+  "root": {
+    "id": "root",
+    "name": "Full Image",
+    "semantic_type": "root",
+    "bbox": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "area": 1.0,
+    "importance": 1.0,
+    "visual_complexity": 1.0,
+    "layer": 0,
+    "patch_plan": null,
+    "patch_count": 0,
+    "dominant_color": "#ffffff",
+    "color_palette": [
+      "#ffffff"
+    ],
+    "color_strategy": {
+      "base": "#ffffff",
+      "shadow": "#ffffff",
+      "highlight": "#ffffff",
+      "texture": "#ffffff"
+    },
+    "children": [
+      {
+        "id": "background_blur",
+        "name": "blurred green background",
+        "semantic_type": "background",
+        "bbox": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "area": 1.0,
+        "importance": 0.5,
+        "visual_complexity": 0.3,
+        "layer": 1,
+        "suggested_primitives": [
+          {
+            "type": "rect",
+            "priority": 1.0
+          }
+        ],
+        "description": "A soft-focus background of green foliage, creating depth and isolating the main subject.",
+        "patch_plan": {
+          "base_patches": 1,
+          "detail_patches": 0,
+          "texture_patches": 0
+        },
+        "patch_count": 1,
+        "dominant_color": "#a5d6a7",
+        "color_palette": [
+          "#a5d6a7",
+          "#81c784",
+          "#66bb6a",
+          "#90ee90"
+        ],
+        "color_strategy": {
+          "base": "#a5d6a7",
+          "shadow": "#81c784",
+          "highlight": "#66bb6a",
+          "texture": "#90ee90"
+        },
+        "children": [
+          {
+            "id": "leaf_large_2",
+            "name": "secondary large green leaf",
+            "semantic_type": "background",
+            "bbox": [
+              0.35,
+              0.55,
+              1.0,
+              0.95
+            ],
+            "area": 0.25999999999999995,
+            "importance": 0.85,
+            "visual_complexity": 0.6,
+            "layer": 2,
+            "suggested_primitives": [
+              {
+                "type": "path",
+                "priority": 1.0
+              }
+            ],
+            "description": "A large green leaf in the lower right, partially framing the flowers and adding depth to the composition.",
+            "patch_plan": {
+              "base_patches": 1,
+              "detail_patches": 0,
+              "texture_patches": 1
+            },
+            "patch_count": 2,
+            "dominant_color": "#2e7d32",
+            "color_palette": [
+              "#2e7d32",
+              "#4caf50",
+              "#1b5e20",
+              "#388e3c"
+            ],
+            "color_strategy": {
+              "base": "#2e7d32",
+              "shadow": "#1b5e20",
+              "highlight": "#4caf50",
+              "texture": "#388e3c"
+            },
+            "children": [
+              {
+                "id": "leaf_large_secondary",
+                "name": "secondary large green leaf",
+                "semantic_type": "background",
+                "bbox": [
+                  0.3,
+                  0.5,
+                  0.95,
+                  0.9
+                ],
+                "area": 0.25999999999999995,
+                "importance": 0.8,
+                "visual_complexity": 0.7,
+                "layer": 2,
+                "suggested_primitives": [
+                  {
+                    "type": "path",
+                    "priority": 1.0
+                  }
+                ],
+                "description": "绘制次要大叶片的叶脉和边缘细节，注意叶片的形状和光影变化，以增强叶片的立体感和自然感。",
+                "patch_plan": {
+                  "base_patches": 20,
+                  "detail_patches": 14,
+                  "texture_patches": 10,
+                  "reason": "补充次要大叶片的更多细节，包括叶脉和边缘的描绘，以增强叶片的质感和层次感。"
+                },
+                "patch_count": 44,
+                "children": [
+                  {
+                    "id": "leaf_secondary_shadow_1",
+                    "name": "secondary leaf shadow",
+                    "semantic_type": "shadow",
+                    "bbox": [
+                      0.35,
+                      0.6,
+                      0.85,
+                      0.9
+                    ],
+                    "area": 0.15000000000000002,
+                    "importance": 0.8,
+                    "visual_complexity": 0.75,
+                    "layer": 3,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "在次要叶片下方添加柔和的阴影区域，增强叶片的立体感和与背景的分离度。",
+                    "patch_plan": {
+                      "base_patches": 15,
+                      "detail_patches": 10,
+                      "texture_patches": 0,
+                      "reason": "在次要叶片下方添加阴影，表现叶片的层次感和空间位置。"
+                    },
+                    "patch_count": 25,
+                    "children": []
+                  },
+                  {
+                    "id": "leaf_secondary_edge_detail_1",
+                    "name": "secondary leaf edge detail",
+                    "semantic_type": "detail",
+                    "bbox": [
+                      0.32,
+                      0.52,
+                      0.9,
+                      0.88
+                    ],
+                    "area": 0.2088,
+                    "importance": 0.8,
+                    "visual_complexity": 0.75,
+                    "layer": 4,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "在次要叶子边缘添加细微的波浪形轮廓线，模拟叶片的自然卷曲和光影变化",
+                    "patch_plan": {
+                      "base_patches": 10,
+                      "detail_patches": 10,
+                      "texture_patches": 0,
+                      "reason": "补充次要叶子边缘的细节，使其与主叶区分开来，同时保持整体和谐"
+                    },
+                    "patch_count": 20,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "leaf_large_2_shadow_1",
+                "name": "large leaf 2 shadow",
+                "semantic_type": "shadow",
+                "bbox": [
+                  0.4,
+                  0.65,
+                  0.9,
+                  0.9
+                ],
+                "area": 0.125,
+                "importance": 0.75,
+                "visual_complexity": 0.7,
+                "layer": 3,
+                "suggested_primitives": [
+                  {
+                    "type": "path",
+                    "priority": 1.0
+                  }
+                ],
+                "description": "在较大叶片下方添加柔和的阴影区域，增强其立体感和与背景的分离度。",
+                "patch_plan": {
+                  "base_patches": 15,
+                  "detail_patches": 10,
+                  "texture_patches": 0,
+                  "reason": "在较大叶片下方添加阴影，表现其层次感和空间位置。"
+                },
+                "patch_count": 25,
+                "children": []
+              },
+              {
+                "id": "leaf_secondary_texture_1",
+                "name": "secondary leaf surface texture",
+                "semantic_type": "texture",
+                "bbox": [
+                  0.35,
+                  0.55,
+                  1.0,
+                  0.95
+                ],
+                "area": 0.25999999999999995,
+                "importance": 0.8,
+                "visual_complexity": 0.8,
+                "layer": 5,
+                "suggested_primitives": [
+                  {
+                    "type": "path",
+                    "priority": 1.0
+                  }
+                ],
+                "description": "在次级叶片上添加细腻的纹理路径，模拟叶片表面的微小凹凸和光影变化，使叶片看起来更加逼真。",
+                "patch_plan": {
+                  "base_patches": 10,
+                  "detail_patches": 10,
+                  "texture_patches": 10,
+                  "reason": "补充次级叶片的表面纹理，丰富画面细节，增强植物的整体质感"
+                },
+                "patch_count": 30,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "leaf_large_1",
+            "name": "large green leaf",
+            "semantic_type": "background",
+            "bbox": [
+              0.0,
+              0.0,
+              0.5,
+              0.45
+            ],
+            "area": 0.225,
+            "importance": 0.9,
+            "visual_complexity": 0.6,
+            "layer": 2,
+            "suggested_primitives": [
+              {
+                "type": "path",
+                "priority": 1.0
+              }
+            ],
+            "description": "A large, vibrant green leaf occupying the upper left portion of the image, providing a strong contrast to the white flowers.",
+            "patch_plan": {
+              "base_patches": 1,
+              "detail_patches": 0,
+              "texture_patches": 1
+            },
+            "patch_count": 2,
+            "dominant_color": "#2e7d32",
+            "color_palette": [
+              "#2e7d32",
+              "#4caf50",
+              "#1b5e20",
+              "#388e3c"
+            ],
+            "color_strategy": {
+              "base": "#2e7d32",
+              "shadow": "#1b5e20",
+              "highlight": "#4caf50",
+              "texture": "#388e3c"
+            },
+            "children": [
+              {
+                "id": "flower_bud_1",
+                "name": "closed flower bud",
+                "semantic_type": "detail",
+                "bbox": [
+                  0.27,
+                  0.38,
+                  0.36,
+                  0.47
+                ],
+                "area": 0.008099999999999994,
+                "importance": 0.6,
+                "visual_complexity": 0.7,
+                "layer": 4,
+                "suggested_primitives": [
+                  {
+                    "type": "ellipse",
+                    "priority": 1.0
+                  }
+                ],
+                "description": "A small, unopened greenish-white flower bud on a stem.",
+                "patch_plan": {
+                  "base_patches": 1,
+                  "detail_patches": 1,
+                  "texture_patches": 0
+                },
+                "patch_count": 2,
+                "dominant_color": "#d0e0d0",
+                "color_palette": [
+                  "#d0e0d0",
+                  "#b0c0b0",
+                  "#a0b0a0",
+                  "#e0e8e0"
+                ],
+                "color_strategy": {
+                  "base": "#d0e0d0",
+                  "shadow": "#b0c0b0",
+                  "highlight": "#e0e8e0",
+                  "texture": "#a0b0a0"
+                },
+                "children": [
+                  {
+                    "id": "flower_bud_secondary",
+                    "name": "secondary flower bud",
+                    "semantic_type": "detail",
+                    "bbox": [
+                      0.25,
+                      0.35,
+                      0.35,
+                      0.45
+                    ],
+                    "area": 0.010000000000000002,
+                    "importance": 0.7,
+                    "visual_complexity": 0.6,
+                    "layer": 2,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "绘制次要花蕾的形态，注意其与主花朵的比例关系和位置关系，增加画面的层次感。",
+                    "patch_plan": {
+                      "base_patches": 15,
+                      "detail_patches": 10,
+                      "texture_patches": 5,
+                      "reason": "补充次要花蕾的形态，使其与主花朵形成对比，并丰富画面内容。"
+                    },
+                    "patch_count": 30,
+                    "children": [
+                      {
+                        "id": "flower_bud_secondary_texture_1",
+                        "name": "secondary closed flower bud surface texture",
+                        "semantic_type": "texture",
+                        "bbox": [
+                          0.25,
+                          0.35,
+                          0.35,
+                          0.45
+                        ],
+                        "area": 0.010000000000000002,
+                        "importance": 0.75,
+                        "visual_complexity": 0.75,
+                        "layer": 5,
+                        "suggested_primitives": [
+                          {
+                            "type": "path",
+                            "priority": 1.0
+                          }
+                        ],
+                        "description": "在次级闭合花蕾的表面添加细腻的纹理路径，模拟花蕾表面的微小凹凸和光影变化，使花蕾看起来更加逼真。",
+                        "patch_plan": {
+                          "base_patches": 10,
+                          "detail_patches": 10,
+                          "texture_patches": 10,
+                          "reason": "补充次级闭合花蕾的表面纹理，丰富画面细节，增强植物的整体质感"
+                        },
+                        "patch_count": 30,
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "flower_bud_shadow_1",
+                    "name": "closed flower bud shadow",
+                    "semantic_type": "shadow",
+                    "bbox": [
+                      0.28,
+                      0.4,
+                      0.35,
+                      0.46
+                    ],
+                    "area": 0.004199999999999997,
+                    "importance": 0.75,
+                    "visual_complexity": 0.65,
+                    "layer": 3,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "在闭合花蕾下方添加柔和的阴影区域，增强其立体感和与背景的分离度。",
+                    "patch_plan": {
+                      "base_patches": 10,
+                      "detail_patches": 8,
+                      "texture_patches": 0,
+                      "reason": "在闭合花蕾下方添加阴影，表现其立体感和与周围环境的关系。"
+                    },
+                    "patch_count": 18,
+                    "children": []
+                  },
+                  {
+                    "id": "flower_bud_surface_texture_1",
+                    "name": "closed flower bud surface texture",
+                    "semantic_type": "texture",
+                    "bbox": [
+                      0.28,
+                      0.39,
+                      0.35,
+                      0.46
+                    ],
+                    "area": 0.004899999999999997,
+                    "importance": 0.8,
+                    "visual_complexity": 0.75,
+                    "layer": 4,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "在闭合花蕾表面添加细密的点状或短线纹理，模拟其表面的绒毛或细微凹凸",
+                    "patch_plan": {
+                      "base_patches": 6,
+                      "detail_patches": 6,
+                      "texture_patches": 0,
+                      "reason": "为闭合花蕾添加表面细微纹理，表现其未开放时的紧致质感"
+                    },
+                    "patch_count": 12,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "leaf_large_primary",
+                "name": "primary large green leaf",
+                "semantic_type": "background",
+                "bbox": [
+                  0.0,
+                  0.0,
+                  0.45,
+                  0.4
+                ],
+                "area": 0.18000000000000002,
+                "importance": 0.9,
+                "visual_complexity": 0.7,
+                "layer": 2,
+                "suggested_primitives": [
+                  {
+                    "type": "path",
+                    "priority": 1.0
+                  }
+                ],
+                "description": "绘制主要大叶片的叶脉和边缘细节，注意叶片的形状和光影变化，以增强叶片的立体感和自然感。",
+                "patch_plan": {
+                  "base_patches": 22,
+                  "detail_patches": 15,
+                  "texture_patches": 10,
+                  "reason": "补充主要大叶片的更多细节，包括叶脉和边缘的描绘，以增强叶片的质感和层次感。"
+                },
+                "patch_count": 47,
+                "children": [
+                  {
+                    "id": "leaf_primary_shadow_1",
+                    "name": "primary leaf shadow",
+                    "semantic_type": "shadow",
+                    "bbox": [
+                      0.05,
+                      0.15,
+                      0.35,
+                      0.35
+                    ],
+                    "area": 0.05999999999999999,
+                    "importance": 0.85,
+                    "visual_complexity": 0.7,
+                    "layer": 3,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "在主要叶片下方添加柔和的阴影区域，增强叶片的立体感和与背景的分离度。",
+                    "patch_plan": {
+                      "base_patches": 12,
+                      "detail_patches": 8,
+                      "texture_patches": 0,
+                      "reason": "在主要叶片下方添加阴影，表现叶片的厚度和与背景的层次关系。"
+                    },
+                    "patch_count": 20,
+                    "children": []
+                  },
+                  {
+                    "id": "leaf_primary_vein_detail_1",
+                    "name": "primary leaf vein detail",
+                    "semantic_type": "detail",
+                    "bbox": [
+                      0.02,
+                      0.1,
+                      0.25,
+                      0.3
+                    ],
+                    "area": 0.046,
+                    "importance": 0.8,
+                    "visual_complexity": 0.75,
+                    "layer": 4,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "在主要大叶上添加清晰的叶脉线条，包括主脉和侧脉，模拟自然生长状态",
+                    "patch_plan": {
+                      "base_patches": 8,
+                      "detail_patches": 8,
+                      "texture_patches": 0,
+                      "reason": "补充主要大叶的叶脉细节，增强叶片的真实感和层次感"
+                    },
+                    "patch_count": 16,
+                    "children": []
+                  },
+                  {
+                    "id": "leaf_primary_texture_1",
+                    "name": "primary leaf surface texture",
+                    "semantic_type": "texture",
+                    "bbox": [
+                      0.02,
+                      0.1,
+                      0.25,
+                      0.3
+                    ],
+                    "area": 0.046,
+                    "importance": 0.85,
+                    "visual_complexity": 0.85,
+                    "layer": 5,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "在主叶片上添加细致的纹理路径，模拟叶脉的走向和叶片表面的细微起伏，提升真实感。",
+                    "patch_plan": {
+                      "base_patches": 10,
+                      "detail_patches": 10,
+                      "texture_patches": 10,
+                      "reason": "补充主叶片的表面纹理，增强其自然质感和细节表现"
+                    },
+                    "patch_count": 30,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "stem_main",
+            "name": "main flower stem",
+            "semantic_type": "detail",
+            "bbox": [
+              0.33,
+              0.3,
+              0.65,
+              0.75
+            ],
+            "area": 0.14400000000000002,
+            "importance": 0.7,
+            "visual_complexity": 0.7,
+            "layer": 3,
+            "suggested_primitives": [
+              {
+                "type": "path",
+                "priority": 1.0
+              }
+            ],
+            "description": "The central green stem supporting the main flower bells, with a smooth texture and slight curvature.",
+            "patch_plan": {
+              "base_patches": 1,
+              "detail_patches": 1,
+              "texture_patches": 1
+            },
+            "patch_count": 3,
+            "dominant_color": "#4caf50",
+            "color_palette": [
+              "#4caf50",
+              "#2e7d32",
+              "#66bb6a",
+              "#388e3c"
+            ],
+            "color_strategy": {
+              "base": "#4caf50",
+              "shadow": "#2e7d32",
+              "highlight": "#66bb6a",
+              "texture": "#388e3c"
+            },
+            "children": [
+              {
+                "id": "flower_bell_2",
+                "name": "secondary flower bell",
+                "semantic_type": "detail",
+                "bbox": [
+                  0.48,
+                  0.58,
+                  0.61,
+                  0.71
+                ],
+                "area": 0.016900000000000002,
+                "importance": 0.75,
+                "visual_complexity": 0.9,
+                "layer": 5,
+                "suggested_primitives": [
+                  {
+                    "type": "path",
+                    "priority": 1.0
+                  }
+                ],
+                "description": "Another prominent white flower bell, slightly smaller than the main one, with similar petal structure and shading.",
+                "patch_plan": {
+                  "base_patches": 1,
+                  "detail_patches": 2,
+                  "texture_patches": 1
+                },
+                "patch_count": 4,
+                "dominant_color": "#ffffff",
+                "color_palette": [
+                  "#ffffff",
+                  "#f0f0f0",
+                  "#e0e0e0"
+                ],
+                "color_strategy": {
+                  "base": "#ffffff",
+                  "shadow": "#f0f0f0",
+                  "highlight": "#ffffff",
+                  "texture": "#e0e0e0"
+                },
+                "children": [
+                  {
+                    "id": "flower_bell_highlight_2",
+                    "name": "secondary flower bell highlight",
+                    "semantic_type": "highlight",
+                    "bbox": [
+                      0.5,
+                      0.6,
+                      0.6,
+                      0.68
+                    ],
+                    "area": 0.008000000000000005,
+                    "importance": 0.85,
+                    "visual_complexity": 0.8,
+                    "layer": 3,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "在次要花铃顶部边缘添加高光区域，模拟光线反射效果，使花朵看起来更加饱满和生动。",
+                    "patch_plan": {
+                      "base_patches": 10,
+                      "detail_patches": 10,
+                      "texture_patches": 0,
+                      "reason": "在次要花铃顶部添加高光，突出其受光面，增强花瓣的光泽感。"
+                    },
+                    "patch_count": 20,
+                    "children": []
+                  },
+                  {
+                    "id": "flower_bell_highlights_2",
+                    "name": "secondary flower bell highlights",
+                    "semantic_type": "highlight",
+                    "bbox": [
+                      0.48,
+                      0.58,
+                      0.61,
+                      0.71
+                    ],
+                    "area": 0.016900000000000002,
+                    "importance": 0.85,
+                    "visual_complexity": 0.85,
+                    "layer": 5,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "在次级花bell的顶部和侧面添加高光路径，模拟光线照射下的明亮效果，使花朵更加生动。",
+                    "patch_plan": {
+                      "base_patches": 10,
+                      "detail_patches": 10,
+                      "texture_patches": 10,
+                      "reason": "补充次级花bell的高光区域，使其与主花bell形成呼应，增强整体亮度"
+                    },
+                    "patch_count": 30,
+                    "children": []
+                  },
+                  {
+                    "id": "flower_bell_shadows_2",
+                    "name": "secondary flower bell shadows",
+                    "semantic_type": "shadow",
+                    "bbox": [
+                      0.48,
+                      0.6,
+                      0.6,
+                      0.68
+                    ],
+                    "area": 0.009600000000000008,
+                    "importance": 0.75,
+                    "visual_complexity": 0.8,
+                    "layer": 5,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "在次级花bell的底部和内侧添加阴影路径，模拟花瓣的自然形态和光影关系。",
+                    "patch_plan": {
+                      "base_patches": 10,
+                      "detail_patches": 10,
+                      "texture_patches": 10,
+                      "reason": "补充次级花bell的内部阴影，增强其立体感和与主花bell的区分度"
+                    },
+                    "patch_count": 30,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "flower_bell_1",
+                "name": "main flower bell",
+                "semantic_type": "detail",
+                "bbox": [
+                  0.34,
+                  0.46,
+                  0.47,
+                  0.58
+                ],
+                "area": 0.015599999999999985,
+                "importance": 0.8,
+                "visual_complexity": 0.9,
+                "layer": 5,
+                "suggested_primitives": [
+                  {
+                    "type": "path",
+                    "priority": 1.0
+                  }
+                ],
+                "description": "The main white bell-shaped flower, showing fine petal texture and slight shadowing to give depth.",
+                "patch_plan": {
+                  "base_patches": 1,
+                  "detail_patches": 2,
+                  "texture_patches": 1
+                },
+                "patch_count": 4,
+                "dominant_color": "#ffffff",
+                "color_palette": [
+                  "#ffffff",
+                  "#f0f0f0",
+                  "#e0e0e0"
+                ],
+                "color_strategy": {
+                  "base": "#ffffff",
+                  "shadow": "#f0f0f0",
+                  "highlight": "#ffffff",
+                  "texture": "#e0e0e0"
+                },
+                "children": [
+                  {
+                    "id": "flower_bell_main",
+                    "name": "main flower bell structure",
+                    "semantic_type": "detail",
+                    "bbox": [
+                      0.3,
+                      0.4,
+                      0.5,
+                      0.6
+                    ],
+                    "area": 0.039999999999999994,
+                    "importance": 0.9,
+                    "visual_complexity": 0.8,
+                    "layer": 2,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "绘制主花朵的完整形态，包括花瓣的曲线和连接处的细节，以形成清晰的花朵轮廓。",
+                    "patch_plan": {
+                      "base_patches": 20,
+                      "detail_patches": 15,
+                      "texture_patches": 10,
+                      "reason": "补充主花朵的基本形态，包括花瓣的轮廓和立体感，这是花朵主体结构的关键部分。"
+                    },
+                    "patch_count": 45,
+                    "children": [
+                      {
+                        "id": "flower_bell_shadow_1",
+                        "name": "main flower bell shadow",
+                        "semantic_type": "shadow",
+                        "bbox": [
+                          0.32,
+                          0.45,
+                          0.48,
+                          0.59
+                        ],
+                        "area": 0.02239999999999999,
+                        "importance": 0.9,
+                        "visual_complexity": 0.8,
+                        "layer": 3,
+                        "suggested_primitives": [
+                          {
+                            "type": "path",
+                            "priority": 1.0
+                          }
+                        ],
+                        "description": "在主花铃下方添加柔和的阴影区域，模拟光线从上方照射时产生的自然阴影效果。",
+                        "patch_plan": {
+                          "base_patches": 15,
+                          "detail_patches": 10,
+                          "texture_patches": 0,
+                          "reason": "补充主花铃的底部阴影，增强其立体感和与背景的分离度。"
+                        },
+                        "patch_count": 25,
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "flower_bell_highlight_1",
+                    "name": "main flower bell highlight",
+                    "semantic_type": "highlight",
+                    "bbox": [
+                      0.35,
+                      0.47,
+                      0.45,
+                      0.56
+                    ],
+                    "area": 0.009000000000000011,
+                    "importance": 0.9,
+                    "visual_complexity": 0.8,
+                    "layer": 3,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "在主花铃顶部边缘添加高光区域，模拟光线反射效果，使花朵看起来更加饱满和生动。",
+                    "patch_plan": {
+                      "base_patches": 10,
+                      "detail_patches": 10,
+                      "texture_patches": 0,
+                      "reason": "在主花铃顶部添加高光，突出其受光面，增强花瓣的光泽感。"
+                    },
+                    "patch_count": 20,
+                    "children": []
+                  },
+                  {
+                    "id": "flower_bell_edge_detail_1",
+                    "name": "main flower bell edge detail",
+                    "semantic_type": "detail",
+                    "bbox": [
+                      0.32,
+                      0.47,
+                      0.45,
+                      0.56
+                    ],
+                    "area": 0.01170000000000001,
+                    "importance": 0.9,
+                    "visual_complexity": 0.8,
+                    "layer": 4,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "在主花铃边缘添加细致的轮廓线，模拟花瓣的自然卷曲和光影过渡",
+                    "patch_plan": {
+                      "base_patches": 10,
+                      "detail_patches": 10,
+                      "texture_patches": 0,
+                      "reason": "补充主花铃边缘的细腻曲线，增强立体感和真实感"
+                    },
+                    "patch_count": 20,
+                    "children": []
+                  },
+                  {
+                    "id": "flower_bell_center_highlight_1",
+                    "name": "main flower bell center highlight",
+                    "semantic_type": "highlight",
+                    "bbox": [
+                      0.34,
+                      0.48,
+                      0.43,
+                      0.54
+                    ],
+                    "area": 0.005400000000000003,
+                    "importance": 0.85,
+                    "visual_complexity": 0.8,
+                    "layer": 4,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "在主花铃中心区域添加柔和的高光，模拟光线照射效果，增强花朵的光泽感",
+                    "patch_plan": {
+                      "base_patches": 8,
+                      "detail_patches": 8,
+                      "texture_patches": 0,
+                      "reason": "在花铃中心添加高光，突出其晶莹剔透的质感"
+                    },
+                    "patch_count": 16,
+                    "children": []
+                  },
+                  {
+                    "id": "flower_bell_highlights_1",
+                    "name": "main flower bell highlights",
+                    "semantic_type": "highlight",
+                    "bbox": [
+                      0.34,
+                      0.46,
+                      0.47,
+                      0.58
+                    ],
+                    "area": 0.015599999999999985,
+                    "importance": 0.9,
+                    "visual_complexity": 0.85,
+                    "layer": 5,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "在主花bell的中心和边缘添加细腻的高光路径，模拟光线反射效果，突出花瓣的透明质感。",
+                    "patch_plan": {
+                      "base_patches": 10,
+                      "detail_patches": 10,
+                      "texture_patches": 10,
+                      "reason": "补充主花bell的高光区域，增强立体感和花瓣的光泽感"
+                    },
+                    "patch_count": 30,
+                    "children": []
+                  },
+                  {
+                    "id": "flower_bell_shadows_1",
+                    "name": "main flower bell shadows",
+                    "semantic_type": "shadow",
+                    "bbox": [
+                      0.32,
+                      0.47,
+                      0.45,
+                      0.56
+                    ],
+                    "area": 0.01170000000000001,
+                    "importance": 0.8,
+                    "visual_complexity": 0.8,
+                    "layer": 5,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "在主花bell的凹陷处添加柔和的阴影路径，模拟花瓣的自然褶皱和光线遮挡效果。",
+                    "patch_plan": {
+                      "base_patches": 10,
+                      "detail_patches": 10,
+                      "texture_patches": 10,
+                      "reason": "补充主花bell的内部阴影，增加层次感和深度"
+                    },
+                    "patch_count": 30,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "stem_secondary",
+                "name": "secondary flower stem",
+                "semantic_type": "detail",
+                "bbox": [
+                  0.35,
+                  0.35,
+                  0.6,
+                  0.7
+                ],
+                "area": 0.0875,
+                "importance": 0.8,
+                "visual_complexity": 0.7,
+                "layer": 2,
+                "suggested_primitives": [
+                  {
+                    "type": "path",
+                    "priority": 1.0
+                  }
+                ],
+                "description": "绘制花茎的分支和连接处的细节，包括花茎的弯曲和转折，以增强花茎的立体感和自然感。",
+                "patch_plan": {
+                  "base_patches": 18,
+                  "detail_patches": 12,
+                  "texture_patches": 8,
+                  "reason": "补充花茎的更多细节，包括分支和连接处的描绘，使花茎更加自然和生动。"
+                },
+                "patch_count": 38,
+                "children": [
+                  {
+                    "id": "stem_secondary_texture_1",
+                    "name": "secondary stem surface texture",
+                    "semantic_type": "texture",
+                    "bbox": [
+                      0.35,
+                      0.35,
+                      0.6,
+                      0.7
+                    ],
+                    "area": 0.0875,
+                    "importance": 0.7,
+                    "visual_complexity": 0.7,
+                    "layer": 5,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "在次级茎上添加细腻的纹理路径，模拟茎部的横向纹路和表面的微小凹凸，使茎部看起来更加逼真。",
+                    "patch_plan": {
+                      "base_patches": 10,
+                      "detail_patches": 10,
+                      "texture_patches": 10,
+                      "reason": "补充次级茎的表面纹理，丰富画面细节，增强植物的整体质感"
+                    },
+                    "patch_count": 30,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "stem_shadow_1",
+                "name": "main stem shadow",
+                "semantic_type": "shadow",
+                "bbox": [
+                  0.35,
+                  0.4,
+                  0.6,
+                  0.7
+                ],
+                "area": 0.07499999999999998,
+                "importance": 0.8,
+                "visual_complexity": 0.7,
+                "layer": 3,
+                "suggested_primitives": [
+                  {
+                    "type": "path",
+                    "priority": 1.0
+                  }
+                ],
+                "description": "在主茎干下方添加柔和的阴影区域，增强其立体感和与背景的分离度。",
+                "patch_plan": {
+                  "base_patches": 12,
+                  "detail_patches": 10,
+                  "texture_patches": 0,
+                  "reason": "在主茎干下方添加阴影，表现其粗细变化和与背景的层次关系。"
+                },
+                "patch_count": 22,
+                "children": []
+              },
+              {
+                "id": "stem_main_surface_detail_1",
+                "name": "main stem surface detail",
+                "semantic_type": "detail",
+                "bbox": [
+                  0.34,
+                  0.32,
+                  0.64,
+                  0.74
+                ],
+                "area": 0.126,
+                "importance": 0.8,
+                "visual_complexity": 0.75,
+                "layer": 4,
+                "suggested_primitives": [
+                  {
+                    "type": "path",
+                    "priority": 1.0
+                  }
+                ],
+                "description": "在主茎上添加节间的细微阴影和表面的小突起，模拟植物茎部的自然特征",
+                "patch_plan": {
+                  "base_patches": 8,
+                  "detail_patches": 8,
+                  "texture_patches": 0,
+                  "reason": "为主茎添加表面细节，如节间和微小突起，增强其真实感"
+                },
+                "patch_count": 16,
+                "children": []
+              },
+              {
+                "id": "stem_main_texture_1",
+                "name": "main stem surface texture",
+                "semantic_type": "texture",
+                "bbox": [
+                  0.34,
+                  0.32,
+                  0.64,
+                  0.74
+                ],
+                "area": 0.126,
+                "importance": 0.75,
+                "visual_complexity": 0.75,
+                "layer": 5,
+                "suggested_primitives": [
+                  {
+                    "type": "path",
+                    "priority": 1.0
+                  }
+                ],
+                "description": "在主茎上添加细致的纹理路径，模拟茎部的纵向纹路和表面的细微凹凸，提升真实感。",
+                "patch_plan": {
+                  "base_patches": 10,
+                  "detail_patches": 10,
+                  "texture_patches": 10,
+                  "reason": "补充主茎的表面纹理，增强其自然质感和细节表现"
+                },
+                "patch_count": 30,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "background_detail_1",
+            "name": "background foliage detail",
+            "semantic_type": "texture",
+            "bbox": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "area": 1.0,
+            "importance": 0.6,
+            "visual_complexity": 0.6,
+            "layer": 5,
+            "suggested_primitives": [
+              {
+                "type": "path",
+                "priority": 1.0
+              }
+            ],
+            "description": "在背景模糊区域添加细腻的纹理路径，模拟远处叶片的轮廓和光影变化，提升画面的层次感和真实感。",
+            "patch_plan": {
+              "base_patches": 10,
+              "detail_patches": 10,
+              "texture_patches": 10,
+              "reason": "补充背景的模糊细节，增强画面的景深感和自然氛围"
+            },
+            "patch_count": 30,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "last_stage_plan": {
+    "stage": 5,
+    "analysis": "当前渲染图相比原图，在花朵的高光、阴影细节以及叶片的纹理表现上较为不足，整体质感和层次感有待提升。",
+    "added": 10,
+    "skipped": 1
+  }
+}

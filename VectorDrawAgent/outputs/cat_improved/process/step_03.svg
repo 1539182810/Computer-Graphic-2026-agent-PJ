@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg:svg xmlns:svg="http://www.w3.org/2000/svg" version="1.1" width="256" height="256">
+  <svg:defs />
+  <svg:g>
+    <svg:rect x="0.0" y="0.0" width="256.0" height="256.0" stroke-width="0.20000000298023224" fill="rgb(255, 249, 239)" opacity="1.0" id="cat_00_background" drawing_step="先铺一层温暖的浅色背景，让后面的轮廓更清楚。" drawing_order="1" drawing_role="background" />
+    <svg:ellipse cx="128.0" cy="151.0" rx="58.0" ry="46.0" stroke-width="2.4000000953674316" fill="rgb(237, 183, 119)" opacity="1.0" id="cat_01_head" drawing_step="用一个横向椭圆画出猫脸的主体轮廓。" drawing_order="2" drawing_role="head" />
+    <svg:ellipse cx="128.0" cy="210.0" rx="42.0" ry="34.0" stroke-width="2.0" fill="rgb(224, 158, 96)" opacity="1.0" id="cat_02_body" drawing_step="在下方补一个柔软的身体，让形象不只停留在头像。" drawing_order="3" drawing_role="body" />
+  </svg:g>
+</svg:svg>

@@ -1,0 +1,404 @@
+[
+  {
+    "element_id": "image_00_background",
+    "order": 1,
+    "role": "background",
+    "text": "先铺一层白色画布，避免透明背景干扰判断。"
+  },
+  {
+    "element_id": "image_01_patch_r0_c0",
+    "order": 2,
+    "role": "color_patch",
+    "text": "观察参考图第 1 行第 1 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_02_patch_r0_c1",
+    "order": 3,
+    "role": "color_patch",
+    "text": "观察参考图第 1 行第 2 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_03_patch_r0_c2",
+    "order": 4,
+    "role": "color_patch",
+    "text": "观察参考图第 1 行第 3 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_04_patch_r0_c3",
+    "order": 5,
+    "role": "color_patch",
+    "text": "观察参考图第 1 行第 4 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_05_patch_r0_c4",
+    "order": 6,
+    "role": "color_patch",
+    "text": "观察参考图第 1 行第 5 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_06_patch_r0_c5",
+    "order": 7,
+    "role": "color_patch",
+    "text": "观察参考图第 1 行第 6 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_07_patch_r0_c6",
+    "order": 8,
+    "role": "color_patch",
+    "text": "观察参考图第 1 行第 7 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_08_patch_r0_c7",
+    "order": 9,
+    "role": "color_patch",
+    "text": "观察参考图第 1 行第 8 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_09_patch_r1_c0",
+    "order": 10,
+    "role": "color_patch",
+    "text": "观察参考图第 2 行第 1 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_10_patch_r1_c1",
+    "order": 11,
+    "role": "color_patch",
+    "text": "观察参考图第 2 行第 2 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_11_patch_r1_c2",
+    "order": 12,
+    "role": "color_patch",
+    "text": "观察参考图第 2 行第 3 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_12_patch_r1_c3",
+    "order": 13,
+    "role": "color_patch",
+    "text": "观察参考图第 2 行第 4 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_13_patch_r1_c4",
+    "order": 14,
+    "role": "color_patch",
+    "text": "观察参考图第 2 行第 5 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_14_patch_r1_c5",
+    "order": 15,
+    "role": "color_patch",
+    "text": "观察参考图第 2 行第 6 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_15_patch_r1_c6",
+    "order": 16,
+    "role": "color_patch",
+    "text": "观察参考图第 2 行第 7 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_16_patch_r1_c7",
+    "order": 17,
+    "role": "color_patch",
+    "text": "观察参考图第 2 行第 8 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_17_patch_r2_c0",
+    "order": 18,
+    "role": "color_patch",
+    "text": "观察参考图第 3 行第 1 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_18_patch_r2_c1",
+    "order": 19,
+    "role": "color_patch",
+    "text": "观察参考图第 3 行第 2 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_19_patch_r2_c2",
+    "order": 20,
+    "role": "color_patch",
+    "text": "观察参考图第 3 行第 3 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_20_patch_r2_c3",
+    "order": 21,
+    "role": "color_patch",
+    "text": "观察参考图第 3 行第 4 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_21_patch_r2_c4",
+    "order": 22,
+    "role": "color_patch",
+    "text": "观察参考图第 3 行第 5 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_22_patch_r2_c5",
+    "order": 23,
+    "role": "color_patch",
+    "text": "观察参考图第 3 行第 6 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_23_patch_r2_c6",
+    "order": 24,
+    "role": "color_patch",
+    "text": "观察参考图第 3 行第 7 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_24_patch_r2_c7",
+    "order": 25,
+    "role": "color_patch",
+    "text": "观察参考图第 3 行第 8 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_25_patch_r3_c0",
+    "order": 26,
+    "role": "color_patch",
+    "text": "观察参考图第 4 行第 1 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_26_patch_r3_c1",
+    "order": 27,
+    "role": "color_patch",
+    "text": "观察参考图第 4 行第 2 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_27_patch_r3_c2",
+    "order": 28,
+    "role": "color_patch",
+    "text": "观察参考图第 4 行第 3 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_28_patch_r3_c3",
+    "order": 29,
+    "role": "color_patch",
+    "text": "观察参考图第 4 行第 4 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_29_patch_r3_c4",
+    "order": 30,
+    "role": "color_patch",
+    "text": "观察参考图第 4 行第 5 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_30_patch_r3_c5",
+    "order": 31,
+    "role": "color_patch",
+    "text": "观察参考图第 4 行第 6 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_31_patch_r3_c6",
+    "order": 32,
+    "role": "color_patch",
+    "text": "观察参考图第 4 行第 7 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_32_patch_r3_c7",
+    "order": 33,
+    "role": "color_patch",
+    "text": "观察参考图第 4 行第 8 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_33_patch_r4_c0",
+    "order": 34,
+    "role": "color_patch",
+    "text": "观察参考图第 5 行第 1 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_34_patch_r4_c1",
+    "order": 35,
+    "role": "color_patch",
+    "text": "观察参考图第 5 行第 2 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_35_patch_r4_c2",
+    "order": 36,
+    "role": "color_patch",
+    "text": "观察参考图第 5 行第 3 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_36_patch_r4_c3",
+    "order": 37,
+    "role": "color_patch",
+    "text": "观察参考图第 5 行第 4 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_37_patch_r4_c4",
+    "order": 38,
+    "role": "color_patch",
+    "text": "观察参考图第 5 行第 5 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_38_patch_r4_c5",
+    "order": 39,
+    "role": "color_patch",
+    "text": "观察参考图第 5 行第 6 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_39_patch_r4_c6",
+    "order": 40,
+    "role": "color_patch",
+    "text": "观察参考图第 5 行第 7 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_40_patch_r4_c7",
+    "order": 41,
+    "role": "color_patch",
+    "text": "观察参考图第 5 行第 8 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_41_patch_r5_c0",
+    "order": 42,
+    "role": "color_patch",
+    "text": "观察参考图第 6 行第 1 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_42_patch_r5_c1",
+    "order": 43,
+    "role": "color_patch",
+    "text": "观察参考图第 6 行第 2 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_43_patch_r5_c2",
+    "order": 44,
+    "role": "color_patch",
+    "text": "观察参考图第 6 行第 3 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_44_patch_r5_c3",
+    "order": 45,
+    "role": "color_patch",
+    "text": "观察参考图第 6 行第 4 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_45_patch_r5_c4",
+    "order": 46,
+    "role": "color_patch",
+    "text": "观察参考图第 6 行第 5 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_46_patch_r5_c5",
+    "order": 47,
+    "role": "color_patch",
+    "text": "观察参考图第 6 行第 6 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_47_patch_r5_c6",
+    "order": 48,
+    "role": "color_patch",
+    "text": "观察参考图第 6 行第 7 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_48_patch_r5_c7",
+    "order": 49,
+    "role": "color_patch",
+    "text": "观察参考图第 6 行第 8 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_49_patch_r6_c0",
+    "order": 50,
+    "role": "color_patch",
+    "text": "观察参考图第 7 行第 1 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_50_patch_r6_c1",
+    "order": 51,
+    "role": "color_patch",
+    "text": "观察参考图第 7 行第 2 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_51_patch_r6_c2",
+    "order": 52,
+    "role": "color_patch",
+    "text": "观察参考图第 7 行第 3 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_52_patch_r6_c3",
+    "order": 53,
+    "role": "color_patch",
+    "text": "观察参考图第 7 行第 4 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_53_patch_r6_c4",
+    "order": 54,
+    "role": "color_patch",
+    "text": "观察参考图第 7 行第 5 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_54_patch_r6_c5",
+    "order": 55,
+    "role": "color_patch",
+    "text": "观察参考图第 7 行第 6 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_55_patch_r6_c6",
+    "order": 56,
+    "role": "color_patch",
+    "text": "观察参考图第 7 行第 7 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_56_patch_r6_c7",
+    "order": 57,
+    "role": "color_patch",
+    "text": "观察参考图第 7 行第 8 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_57_patch_r7_c0",
+    "order": 58,
+    "role": "color_patch",
+    "text": "观察参考图第 8 行第 1 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_58_patch_r7_c1",
+    "order": 59,
+    "role": "color_patch",
+    "text": "观察参考图第 8 行第 2 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_59_patch_r7_c2",
+    "order": 60,
+    "role": "color_patch",
+    "text": "观察参考图第 8 行第 3 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_60_patch_r7_c3",
+    "order": 61,
+    "role": "color_patch",
+    "text": "观察参考图第 8 行第 4 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_61_patch_r7_c4",
+    "order": 62,
+    "role": "color_patch",
+    "text": "观察参考图第 8 行第 5 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_62_patch_r7_c5",
+    "order": 63,
+    "role": "color_patch",
+    "text": "观察参考图第 8 行第 6 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_63_patch_r7_c6",
+    "order": 64,
+    "role": "color_patch",
+    "text": "观察参考图第 8 行第 7 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_64_patch_r7_c7",
+    "order": 65,
+    "role": "color_patch",
+    "text": "观察参考图第 8 行第 8 列的主色，先铺一个简化色块。"
+  },
+  {
+    "element_id": "image_65_upper_contour",
+    "order": 66,
+    "role": "upper_contour",
+    "text": "用一条柔和曲线概括画面上半部分的明暗边界。"
+  },
+  {
+    "element_id": "image_66_lower_contour",
+    "order": 67,
+    "role": "lower_contour",
+    "text": "再用一条曲线概括下半部分的轮廓走向。"
+  }
+]

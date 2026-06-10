@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg:svg xmlns:svg="http://www.w3.org/2000/svg" version="1.1" width="256" height="256">
+  <svg:defs />
+  <svg:g>
+    <svg:rect x="0.0" y="0.0" width="256.0" height="256.0" stroke-width="0.20000000298023224" fill="rgb(255, 246, 247)" opacity="1.0" id="image_00_background" drawing_step="先铺一层白色画布，避免透明背景干扰判断。" drawing_order="1" drawing_role="background" />
+    <svg:rect x="0.0" y="0.0" width="32.0" height="32.0" stroke-width="0.20000000298023224" fill="rgb(255, 252, 247)" opacity="1.0" id="image_01_patch_r0_c0" drawing_step="观察参考图第 1 行第 1 列的主色，先铺一个简化色块。" drawing_order="2" drawing_role="color_patch" />
+    <svg:rect x="32.0" y="0.0" width="32.0" height="32.0" stroke-width="0.20000000298023224" fill="rgb(255, 253, 248)" opacity="0.98528683" id="image_02_patch_r0_c1" drawing_step="观察参考图第 1 行第 2 列的主色，先铺一个简化色块。" drawing_order="3" drawing_role="color_patch" />
+    <svg:rect x="64.0" y="0.0" width="32.0" height="32.0" stroke-width="0.20000000298023224" fill="rgb(255, 250, 245)" opacity="1.0" id="image_03_patch_r0_c2" drawing_step="观察参考图第 1 行第 3 列的主色，先铺一个简化色块。" drawing_order="4" drawing_role="color_patch" />
+    <svg:rect x="96.0" y="0.0" width="32.0" height="32.0" stroke-width="0.20000000298023224" fill="rgb(255, 250, 245)" opacity="1.0" id="image_04_patch_r0_c3" drawing_step="观察参考图第 1 行第 4 列的主色，先铺一个简化色块。" drawing_order="5" drawing_role="color_patch" />
+    <svg:rect x="128.0" y="0.0" width="32.0" height="32.0" stroke-width="0.20000000298023224" fill="rgb(255, 250, 245)" opacity="1.0" id="image_05_patch_r0_c4" drawing_step="观察参考图第 1 行第 5 列的主色，先铺一个简化色块。" drawing_order="6" drawing_role="color_patch" />
+    <svg:rect x="160.0" y="0.0" width="32.0" height="32.0" stroke-width="0.20000000298023224" fill="rgb(255, 250, 245)" opacity="1.0" id="image_06_patch_r0_c5" drawing_step="观察参考图第 1 行第 6 列的主色，先铺一个简化色块。" drawing_order="7" drawing_role="color_patch" />
+    <svg:rect x="192.0" y="0.0" width="32.0" height="32.0" stroke-width="0.20000000298023224" fill="rgb(255, 253, 248)" opacity="0.98593813" id="image_07_patch_r0_c6" drawing_step="观察参考图第 1 行第 7 列的主色，先铺一个简化色块。" drawing_order="8" drawing_role="color_patch" />
+    <svg:rect x="224.0" y="0.0" width="32.0" height="32.0" stroke-width="0.20000000298023224" fill="rgb(255, 252, 247)" opacity="1.0" id="image_08_patch_r0_c7" drawing_step="观察参考图第 1 行第 8 列的主色，先铺一个简化色块。" drawing_order="9" drawing_role="color_patch" />
+    <svg:rect x="0.0" y="32.0" width="32.0" height="32.0" stroke-width="0.20000000298023224" fill="rgb(255, 252, 247)" opacity="1.0" id="image_09_patch_r1_c0" drawing_step="观察参考图第 2 行第 1 列的主色，先铺一个简化色块。" drawing_order="10" drawing_role="color_patch" />
+    <svg:rect x="32.0" y="32.0" width="32.0" height="32.0" stroke-width="0.20000000298023224" fill="rgb(255, 250, 245)" opacity="1.0" id="image_10_patch_r1_c1" drawing_step="观察参考图第 2 行第 2 列的主色，先铺一个简化色块。" drawing_order="11" drawing_role="color_patch" />
+    <svg:rect x="64.0" y="32.0" width="32.0" height="32.0" stroke-width="0.20000000298023224" fill="rgb(255, 250, 245)" opacity="0.9942633" id="image_11_patch_r1_c2" drawing_step="观察参考图第 2 行第 3 列的主色，先铺一个简化色块。" drawing_order="12" drawing_role="color_patch" />
+    <svg:rect x="96.0" y="32.0" width="32.0" height="32.0" stroke-width="0.20000000298023224" fill="rgb(255, 250, 246)" opacity="0.9863853" id="image_12_patch_r1_c3" drawing_step="观察参考图第 2 行第 4 列的主色，先铺一个简化色块。" drawing_order="13" drawing_role="color_patch" />
+    <svg:rect x="128.0" y="32.0" width="32.0" height="32.0" stroke-width="0.20000000298023224" fill="rgb(255, 250, 246)" opacity="0.98641133" id="image_13_patch_r1_c4" drawing_step="观察参考图第 2 行第 5 列的主色，先铺一个简化色块。" drawing_order="14" drawing_role="color_patch" />
+    <svg:rect x="160.0" y="32.0" width="32.0" height="32.0" stroke-width="0.20000000298023224" fill="rgb(255, 250, 245)" opacity="0.99398595" id="image_14_patch_r1_c5" drawing_step="观察参考图第 2 行第 6 列的主色，先铺一个简化色块。" drawing_order="15" drawing_role="color_patch" />
+    <svg:rect x="192.0" y="32.0" width="32.0" height="32.0" stroke-width="0.20000000298023224" fill="rgb(255, 250, 245)" opacity="1.0" id="image_15_patch_r1_c6" drawing_step="观察参考图第 2 行第 7 列的主色，先铺一个简化色块。" drawing_order="16" drawing_role="color_patch" />
+    <svg:rect x="224.0" y="32.0" width="32.0" height="32.0" stroke-width="0.20000000298023224" fill="rgb(255, 252, 247)" opacity="1.0" id="image_16_patch_r1_c7" drawing_step="观察参考图第 2 行第 8 列的主色，先铺一个简化色块。" drawing_order="17" drawing_role="color_patch" />
+    <svg:rect x="0.0" y="64.0" width="32.0" height="32.0" stroke-width="0.20000000298023224" fill="rgb(255, 252, 246)" opacity="0.9887797" id="image_17_patch_r2_c0" drawing_step="观察参考图第 3 行第 1 列的主色，先铺一个简化色块。" drawing_order="18" drawing_role="color_patch" />
+    <svg:rect x="32.0" y="64.0" width="32.0" height="32.0" stroke-width="0.20000000298023224" fill="rgb(255, 255, 254)" opacity="0.96641135" id="image_18_patch_r2_c1" drawing_step="观察参考图第 3 行第 2 列的主色，先铺一个简化色块。" drawing_order="19" drawing_role="color_patch" />
+    <svg:rect x="64.0" y="64.0" width="32.0" height="32.0" stroke-width="0.20000000298023224" fill="rgb(255, 254, 244)" opacity="0.96100867" id="image_19_patch_r2_c2" drawing_step="观察参考图第 3 行第 3 列的主色，先铺一个简化色块。" drawing_order="20" drawing_role="color_patch" />
+    <svg:rect x="96.0" y="64.0" width="32.0" height="32.0" stroke-width="0.20000000298023224" fill="rgb(255, 239, 222)" opacity="1.0" id="image_20_patch_r2_c3" drawing_step="观察参考图第 3 行第 4 列的主色，先铺一个简化色块。" drawing_order="21" drawing_role="color_patch" />
+  </svg:g>
+</svg:svg>

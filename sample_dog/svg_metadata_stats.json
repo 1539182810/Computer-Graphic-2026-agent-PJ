@@ -1,0 +1,15 @@
+{
+  "total_shapes": 25,
+  "layer_distribution": {
+    "0": 1,
+    "1": 12,
+    "2": 6,
+    "3": 6
+  },
+  "semantic_distribution": {
+    "canvas": 1,
+    "ground": 3,
+    "animal": 15,
+    "detail": 6
+  }
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "element_id": "cat_00_head",
+    "order": 1,
+    "role": "head",
+    "text": "先画一个温暖的椭圆作为猫的脸部轮廓。"
+  },
+  {
+    "element_id": "cat_01_left_ear",
+    "order": 2,
+    "role": "left_ear",
+    "text": "在左上方加一个尖三角形，形成左耳。"
+  },
+  {
+    "element_id": "cat_02_right_ear",
+    "order": 3,
+    "role": "right_ear",
+    "text": "在右上方加对称的尖三角形，形成右耳。"
+  },
+  {
+    "element_id": "cat_03_left_eye",
+    "order": 4,
+    "role": "left_eye",
+    "text": "点上左眼，让表情先出现。"
+  },
+  {
+    "element_id": "cat_04_right_eye",
+    "order": 5,
+    "role": "right_eye",
+    "text": "点上右眼，保持和左眼平衡。"
+  },
+  {
+    "element_id": "cat_05_nose",
+    "order": 6,
+    "role": "nose",
+    "text": "在脸中央画一个小三角鼻子。"
+  },
+  {
+    "element_id": "cat_06_mouth",
+    "order": 7,
+    "role": "mouth",
+    "text": "用两段柔和曲线画出猫嘴。"
+  },
+  {
+    "element_id": "cat_07_upper_whiskers",
+    "order": 8,
+    "role": "upper_whiskers",
+    "text": "从脸颊向外拉出左侧胡须线。"
+  },
+  {
+    "element_id": "cat_08_upper_whiskers",
+    "order": 9,
+    "role": "upper_whiskers",
+    "text": "从另一侧脸颊向外拉出右侧胡须线。"
+  },
+  {
+    "element_id": "cat_09_lower_whiskers",
+    "order": 10,
+    "role": "lower_whiskers",
+    "text": "从脸颊向外拉出左侧胡须线。"
+  },
+  {
+    "element_id": "cat_10_lower_whiskers",
+    "order": 11,
+    "role": "lower_whiskers",
+    "text": "从另一侧脸颊向外拉出右侧胡须线。"
+  }
+]

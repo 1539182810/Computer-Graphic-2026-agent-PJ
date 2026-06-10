@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg:svg xmlns:svg="http://www.w3.org/2000/svg" version="1.1" width="256" height="256">
+  <svg:defs />
+  <svg:g>
+    <svg:ellipse cx="88.0" cy="96.0" rx="78.0" ry="92.0" stroke-width="2.0" fill="rgb(216, 209, 188)" opacity="0.75" id="image_00_color_patch" drawing_step="铺出参考图左上区域的主色块。" drawing_order="1" drawing_role="color_patch" />
+    <svg:ellipse cx="168.0" cy="96.0" rx="78.0" ry="92.0" stroke-width="2.0" fill="rgb(147, 178, 209)" opacity="0.75" id="image_01_color_patch" drawing_step="铺出参考图右上区域的主色块。" drawing_order="2" drawing_role="color_patch" />
+    <svg:ellipse cx="88.0" cy="176.0" rx="78.0" ry="92.0" stroke-width="2.0" fill="rgb(188, 147, 168)" opacity="0.75" id="image_02_color_patch" drawing_step="铺出参考图左下区域的主色块。" drawing_order="3" drawing_role="color_patch" />
+    <svg:ellipse cx="168.0" cy="176.0" rx="78.0" ry="92.0" stroke-width="2.0" fill="rgb(102, 107, 91)" opacity="0.75" id="image_03_color_patch" drawing_step="铺出参考图右下区域的主色块。" drawing_order="4" drawing_role="color_patch" />
+  </svg:g>
+</svg:svg>

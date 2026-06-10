@@ -1,0 +1,1301 @@
+{
+  "scene_summary": "A vibrant sunset over a beach with colorful sky, ocean waves, and reflective sand.",
+  "global_style": {
+    "color_style": "realistic",
+    "lighting": "strong",
+    "background": "complex",
+    "canvas_color": "#000000",
+    "background_color": "#000000"
+  },
+  "root": {
+    "id": "root",
+    "name": "Full Image",
+    "semantic_type": "root",
+    "bbox": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "area": 1.0,
+    "importance": 1.0,
+    "visual_complexity": 1.0,
+    "layer": 0,
+    "patch_plan": null,
+    "patch_count": 0,
+    "dominant_color": "#000000",
+    "color_palette": [
+      "#000000"
+    ],
+    "color_strategy": {
+      "base": "#000000",
+      "shadow": "#000000",
+      "highlight": "#000000",
+      "texture": "#000000"
+    },
+    "children": [
+      {
+        "id": "sky",
+        "name": "sky",
+        "semantic_type": "sky",
+        "bbox": [
+          0.0,
+          0.0,
+          1.0,
+          0.4
+        ],
+        "area": 0.4,
+        "importance": 0.8,
+        "visual_complexity": 0.9,
+        "layer": 1,
+        "suggested_primitives": [
+          {
+            "type": "path",
+            "priority": 1.0
+          }
+        ],
+        "description": "The upper portion of the image showing a sunset sky with scattered clouds illuminated by the sun.",
+        "patch_plan": {
+          "base_patches": 1,
+          "detail_patches": 1,
+          "texture_patches": 1
+        },
+        "patch_count": 3,
+        "dominant_color": "#FF6B00",
+        "color_palette": [
+          "#FF6B00",
+          "#FF3300",
+          "#FFD700",
+          "#0000FF"
+        ],
+        "color_strategy": {
+          "base": "#FF6B00",
+          "shadow": "#FF3300",
+          "highlight": "#FFD700",
+          "texture": "#0000FF"
+        },
+        "children": [
+          {
+            "id": "cloud_structure",
+            "name": "cloud_structure",
+            "semantic_type": "background",
+            "bbox": [
+              0.0,
+              0.0,
+              1.0,
+              0.4
+            ],
+            "area": 0.4,
+            "importance": 0.9,
+            "visual_complexity": 0.8,
+            "layer": 2,
+            "suggested_primitives": [
+              {
+                "type": "path",
+                "priority": 1.0
+              }
+            ],
+            "description": "补充云彩的结构和层次，增加其丰富性和真实感",
+            "patch_plan": {
+              "base_patches": 30,
+              "detail_patches": 20,
+              "texture_patches": 0,
+              "reason": "需要补充云彩的结构和层次，使其更加丰富和真实"
+            },
+            "patch_count": 50,
+            "children": [
+              {
+                "id": "cloud_top_right",
+                "name": "cloud_top_right",
+                "semantic_type": "background",
+                "bbox": [
+                  0.6,
+                  0.0,
+                  1.0,
+                  0.2
+                ],
+                "area": 0.08000000000000002,
+                "importance": 0.9,
+                "visual_complexity": 0.8,
+                "layer": 3,
+                "suggested_primitives": [
+                  {
+                    "type": "path",
+                    "priority": 1.0
+                  }
+                ],
+                "description": "描绘顶部右侧云层的具体形状和色彩过渡，增强天空的层次感和视觉冲击力。",
+                "patch_plan": {
+                  "base_patches": 15,
+                  "detail_patches": 20,
+                  "texture_patches": 10,
+                  "reason": "顶部右侧的云层需要更具体的形状和色彩渐变，以表现夕阳下的层次感。"
+                },
+                "patch_count": 45,
+                "children": [
+                  {
+                    "id": "cloud_top_right_texture",
+                    "name": "cloud_top_right_texture",
+                    "semantic_type": "background",
+                    "bbox": [
+                      0.6,
+                      0.0,
+                      1.0,
+                      0.2
+                    ],
+                    "area": 0.08000000000000002,
+                    "importance": 0.9,
+                    "visual_complexity": 0.85,
+                    "layer": 5,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "在右上角天空区域添加细致的云彩纹理，包括不同形状和深浅的色块，模拟真实云彩的蓬松感和光影变化。",
+                    "patch_plan": {
+                      "base_patches": 20,
+                      "detail_patches": 30,
+                      "texture_patches": 30,
+                      "reason": "需要补充右侧天空云彩的复杂纹理和色彩渐变，以匹配原图中丰富的橙红色调和云朵层次感。"
+                    },
+                    "patch_count": 80,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "cloud_bottom_left",
+                "name": "cloud_bottom_left",
+                "semantic_type": "background",
+                "bbox": [
+                  0.0,
+                  0.2,
+                  0.3,
+                  0.45
+                ],
+                "area": 0.075,
+                "importance": 0.9,
+                "visual_complexity": 0.8,
+                "layer": 3,
+                "suggested_primitives": [
+                  {
+                    "type": "path",
+                    "priority": 1.0
+                  }
+                ],
+                "description": "细化左下角云层的形态，突出其与阳光的交互，增加画面的动态感。",
+                "patch_plan": {
+                  "base_patches": 15,
+                  "detail_patches": 20,
+                  "texture_patches": 10,
+                  "reason": "左下角的云层需要更细致的形态，以表现其与太阳光的互动效果。"
+                },
+                "patch_count": 45,
+                "children": [
+                  {
+                    "id": "cloud_bottom_detail",
+                    "name": "cloud_bottom_detail",
+                    "semantic_type": "background",
+                    "bbox": [
+                      0.0,
+                      0.2,
+                      0.3,
+                      0.45
+                    ],
+                    "area": 0.075,
+                    "importance": 0.85,
+                    "visual_complexity": 0.8,
+                    "layer": 4,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "在底部左侧云彩区域添加更多细节，增强其与天空和海洋的融合感，并丰富色彩层次。",
+                    "patch_plan": {
+                      "base_patches": 15,
+                      "detail_patches": 25,
+                      "texture_patches": 10,
+                      "reason": "底部左侧云彩区域需要补充细节，以表现其与天空和海洋的过渡效果，并增加色彩的丰富性。"
+                    },
+                    "patch_count": 50,
+                    "children": []
+                  },
+                  {
+                    "id": "cloud_bottom_left_detail",
+                    "name": "cloud_bottom_left_detail",
+                    "semantic_type": "background",
+                    "bbox": [
+                      0.0,
+                      0.2,
+                      0.3,
+                      0.45
+                    ],
+                    "area": 0.075,
+                    "importance": 0.9,
+                    "visual_complexity": 0.85,
+                    "layer": 5,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "在左下角云层区域添加更多细微的色块和轮廓，突出云彩的流动感和色彩渐变，特别是橙红与紫色的融合。",
+                    "patch_plan": {
+                      "base_patches": 15,
+                      "detail_patches": 25,
+                      "texture_patches": 25,
+                      "reason": "需要补充左下角云层的细节，增加色彩过渡和形态变化，使其更贴近原图中云彩的柔和与层次感。"
+                    },
+                    "patch_count": 65,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "cloud_top_detail",
+                "name": "cloud_top_detail",
+                "semantic_type": "background",
+                "bbox": [
+                  0.0,
+                  0.0,
+                  1.0,
+                  0.2
+                ],
+                "area": 0.2,
+                "importance": 0.9,
+                "visual_complexity": 0.85,
+                "layer": 4,
+                "suggested_primitives": [
+                  {
+                    "type": "path",
+                    "priority": 1.0
+                  }
+                ],
+                "description": "在顶部云彩区域添加更多细节点，增强云彩的纹理和色彩变化，使其看起来更加真实和生动。",
+                "patch_plan": {
+                  "base_patches": 20,
+                  "detail_patches": 30,
+                  "texture_patches": 10,
+                  "reason": "顶部云彩区域需要更精细的色彩过渡和形状细节，以表现夕阳下云彩的层次感和动态感。"
+                },
+                "patch_count": 60,
+                "children": [
+                  {
+                    "id": "cloud_top_detail_texture",
+                    "name": "cloud_top_detail_texture",
+                    "semantic_type": "background",
+                    "bbox": [
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.2
+                    ],
+                    "area": 0.2,
+                    "importance": 0.9,
+                    "visual_complexity": 0.85,
+                    "layer": 5,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "在顶部天空区域添加细致的云彩纹理，包括不同形状和深浅的色块，模拟真实云彩的蓬松感和光影变化。",
+                    "patch_plan": {
+                      "base_patches": 20,
+                      "detail_patches": 30,
+                      "texture_patches": 30,
+                      "reason": "需要补充顶部天空云彩的丰富纹理，增强色彩层次和光影效果，使天空显得更加生动。"
+                    },
+                    "patch_count": 80,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "clouds",
+        "name": "clouds",
+        "semantic_type": "sky",
+        "bbox": [
+          0.0,
+          0.0,
+          1.0,
+          0.4
+        ],
+        "area": 0.4,
+        "importance": 0.7,
+        "visual_complexity": 0.8,
+        "layer": 2,
+        "suggested_primitives": [
+          {
+            "type": "path",
+            "priority": 1.0
+          }
+        ],
+        "description": "Clouds in the sky, illuminated by the sunset, displaying vibrant orange, red, and purple colors.",
+        "patch_plan": {
+          "base_patches": 1,
+          "detail_patches": 1,
+          "texture_patches": 1
+        },
+        "patch_count": 3,
+        "dominant_color": "#FF3300",
+        "color_palette": [
+          "#FF3300",
+          "#FF6B00",
+          "#FF0000",
+          "#8B008B"
+        ],
+        "color_strategy": {
+          "base": "#FF3300",
+          "shadow": "#FF6B00",
+          "highlight": "#FF0000",
+          "texture": "#8B008B"
+        },
+        "children": []
+      },
+      {
+        "id": "sand",
+        "name": "sand",
+        "semantic_type": "ground",
+        "bbox": [
+          0.0,
+          0.7,
+          1.0,
+          1.0
+        ],
+        "area": 0.30000000000000004,
+        "importance": 0.6,
+        "visual_complexity": 0.7,
+        "layer": 3,
+        "suggested_primitives": [
+          {
+            "type": "path",
+            "priority": 1.0
+          }
+        ],
+        "description": "Wet sand reflecting the sunset colors, creating a smooth gradient from deep orange to light pink.",
+        "patch_plan": {
+          "base_patches": 1,
+          "detail_patches": 1,
+          "texture_patches": 1
+        },
+        "patch_count": 3,
+        "dominant_color": "#FF6B00",
+        "color_palette": [
+          "#FF6B00",
+          "#FF3300",
+          "#FFD700",
+          "#FFFFFF"
+        ],
+        "color_strategy": {
+          "base": "#FF6B00",
+          "shadow": "#FF3300",
+          "highlight": "#FFD700",
+          "texture": "#FFFFFF"
+        },
+        "children": [
+          {
+            "id": "sand_highlight",
+            "name": "sand_highlight",
+            "semantic_type": "ground",
+            "bbox": [
+              0.0,
+              0.7,
+              1.0,
+              0.85
+            ],
+            "area": 0.15000000000000002,
+            "importance": 0.9,
+            "visual_complexity": 0.8,
+            "layer": 3,
+            "suggested_primitives": [
+              {
+                "type": "path",
+                "priority": 1.0
+              }
+            ],
+            "description": "描绘沙滩的高光区域，增强其质感和与波浪的互动效果。",
+            "patch_plan": {
+              "base_patches": 15,
+              "detail_patches": 20,
+              "texture_patches": 10,
+              "reason": "沙滩的高光区域需要更细腻的表现，以增强其质感和与波浪的互动。"
+            },
+            "patch_count": 45,
+            "children": [
+              {
+                "id": "sand_highlight_detail",
+                "name": "sand_highlight_detail",
+                "semantic_type": "ground",
+                "bbox": [
+                  0.0,
+                  0.7,
+                  1.0,
+                  0.85
+                ],
+                "area": 0.15000000000000002,
+                "importance": 0.9,
+                "visual_complexity": 0.85,
+                "layer": 5,
+                "suggested_primitives": [
+                  {
+                    "type": "path",
+                    "priority": 1.0
+                  }
+                ],
+                "description": "在沙滩高光区域添加细腻的纹理，突出沙滩的光泽感和色彩层次，使其看起来更加逼真。",
+                "patch_plan": {
+                  "base_patches": 20,
+                  "detail_patches": 30,
+                  "texture_patches": 30,
+                  "reason": "需要补充沙滩高光区域的细腻纹理，增强沙滩的光泽感和层次感。"
+                },
+                "patch_count": 80,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ocean",
+        "name": "ocean",
+        "semantic_type": "ground",
+        "bbox": [
+          0.0,
+          0.4,
+          1.0,
+          0.7
+        ],
+        "area": 0.29999999999999993,
+        "importance": 0.6,
+        "visual_complexity": 0.7,
+        "layer": 2,
+        "suggested_primitives": [
+          {
+            "type": "path",
+            "priority": 1.0
+          }
+        ],
+        "description": "The ocean with gentle waves and white foam, reflecting the sunset colors.",
+        "patch_plan": {
+          "base_patches": 1,
+          "detail_patches": 1,
+          "texture_patches": 1
+        },
+        "patch_count": 3,
+        "dominant_color": "#003366",
+        "color_palette": [
+          "#003366",
+          "#0055AA",
+          "#0077CC",
+          "#FFFFFF"
+        ],
+        "color_strategy": {
+          "base": "#003366",
+          "shadow": "#0055AA",
+          "highlight": "#0077CC",
+          "texture": "#FFFFFF"
+        },
+        "children": [
+          {
+            "id": "coastline",
+            "name": "coastline",
+            "semantic_type": "ground",
+            "bbox": [
+              0.0,
+              0.6,
+              1.0,
+              0.7
+            ],
+            "area": 0.09999999999999998,
+            "importance": 0.5,
+            "visual_complexity": 0.5,
+            "layer": 3,
+            "suggested_primitives": [
+              {
+                "type": "path",
+                "priority": 1.0
+              }
+            ],
+            "description": "The shoreline where the ocean meets the sand, with gentle waves lapping at the edge.",
+            "patch_plan": {
+              "base_patches": 1,
+              "detail_patches": 1,
+              "texture_patches": 1
+            },
+            "patch_count": 3,
+            "dominant_color": "#000000",
+            "color_palette": [
+              "#000000",
+              "#333333",
+              "#666666",
+              "#FFFFFF"
+            ],
+            "color_strategy": {
+              "base": "#000000",
+              "shadow": "#333333",
+              "highlight": "#666666",
+              "texture": "#FFFFFF"
+            },
+            "children": [
+              {
+                "id": "coastline_detail",
+                "name": "coastline_detail",
+                "semantic_type": "ground",
+                "bbox": [
+                  0.0,
+                  0.6,
+                  1.0,
+                  0.7
+                ],
+                "area": 0.09999999999999998,
+                "importance": 0.9,
+                "visual_complexity": 0.8,
+                "layer": 2,
+                "suggested_primitives": [
+                  {
+                    "type": "path",
+                    "priority": 1.0
+                  }
+                ],
+                "description": "细化海岸线的形状，增加其自然流动感",
+                "patch_plan": {
+                  "base_patches": 30,
+                  "detail_patches": 20,
+                  "texture_patches": 0,
+                  "reason": "需要细化海岸线的形状，使其与海浪和沙滩更好地融合"
+                },
+                "patch_count": 50,
+                "children": [
+                  {
+                    "id": "coastline_curve",
+                    "name": "coastline_curve",
+                    "semantic_type": "ground",
+                    "bbox": [
+                      0.0,
+                      0.6,
+                      1.0,
+                      0.7
+                    ],
+                    "area": 0.09999999999999998,
+                    "importance": 0.8,
+                    "visual_complexity": 0.7,
+                    "layer": 3,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "描绘海岸线的曲线，增强其自然感和与波浪的互动效果。",
+                    "patch_plan": {
+                      "base_patches": 10,
+                      "detail_patches": 15,
+                      "texture_patches": 10,
+                      "reason": "海岸线的曲线需要更细腻的表现，以增强其自然感和与波浪的互动。"
+                    },
+                    "patch_count": 35,
+                    "children": [
+                      {
+                        "id": "coastline_edge_shadow",
+                        "name": "coastline_edge_shadow",
+                        "semantic_type": "ground",
+                        "bbox": [
+                          0.0,
+                          0.6,
+                          1.0,
+                          0.7
+                        ],
+                        "area": 0.09999999999999998,
+                        "importance": 0.8,
+                        "visual_complexity": 0.75,
+                        "layer": 4,
+                        "suggested_primitives": [
+                          {
+                            "type": "path",
+                            "priority": 1.0
+                          }
+                        ],
+                        "description": "在海岸线边缘添加阴影细节，表现地形的起伏和光影变化，使海岸线看起来更加立体和自然。",
+                        "patch_plan": {
+                          "base_patches": 10,
+                          "detail_patches": 15,
+                          "texture_patches": 10,
+                          "reason": "海岸线边缘需要阴影细节，以表现地形的起伏和光影的变化，增强画面的深度感。"
+                        },
+                        "patch_count": 35,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "coastline_texture",
+                "name": "coastline_texture",
+                "semantic_type": "ground",
+                "bbox": [
+                  0.0,
+                  0.6,
+                  1.0,
+                  0.7
+                ],
+                "area": 0.09999999999999998,
+                "importance": 0.85,
+                "visual_complexity": 0.8,
+                "layer": 5,
+                "suggested_primitives": [
+                  {
+                    "type": "path",
+                    "priority": 1.0
+                  }
+                ],
+                "description": "在海岸线区域添加细腻的纹理，突出海岸线的质感和层次感，使其看起来更加逼真。",
+                "patch_plan": {
+                  "base_patches": 15,
+                  "detail_patches": 25,
+                  "texture_patches": 25,
+                  "reason": "需要补充海岸线区域的细腻纹理，增强海岸线的质感和层次感。"
+                },
+                "patch_count": 65,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "mountains",
+            "name": "mountains",
+            "semantic_type": "ground",
+            "bbox": [
+              0.5,
+              0.45,
+              1.0,
+              0.55
+            ],
+            "area": 0.05000000000000002,
+            "importance": 0.4,
+            "visual_complexity": 0.4,
+            "layer": 2,
+            "suggested_primitives": [
+              {
+                "type": "path",
+                "priority": 1.0
+              }
+            ],
+            "description": "Silhouettes of distant mountains under the colorful sky.",
+            "patch_plan": {
+              "base_patches": 1,
+              "detail_patches": 0,
+              "texture_patches": 0
+            },
+            "patch_count": 1,
+            "dominant_color": "#1E1E1E",
+            "color_palette": [
+              "#1E1E1E",
+              "#333333",
+              "#555555",
+              "#000000"
+            ],
+            "color_strategy": {
+              "base": "#1E1E1E",
+              "shadow": "#333333",
+              "highlight": "#555555",
+              "texture": "#000000"
+            },
+            "children": [
+              {
+                "id": "mountain_range",
+                "name": "mountain_range",
+                "semantic_type": "ground",
+                "bbox": [
+                  0.5,
+                  0.45,
+                  1.0,
+                  0.55
+                ],
+                "area": 0.05000000000000002,
+                "importance": 0.9,
+                "visual_complexity": 0.8,
+                "layer": 2,
+                "suggested_primitives": [
+                  {
+                    "type": "path",
+                    "priority": 1.0
+                  }
+                ],
+                "description": "描绘山脉的轮廓和阴影，增加其立体感和层次感",
+                "patch_plan": {
+                  "base_patches": 30,
+                  "detail_patches": 20,
+                  "texture_patches": 0,
+                  "reason": "需要补充山脉的轮廓和层次感，使其在画面中更加突出"
+                },
+                "patch_count": 50,
+                "children": [
+                  {
+                    "id": "mountain_shadow",
+                    "name": "mountain_shadow",
+                    "semantic_type": "ground",
+                    "bbox": [
+                      0.5,
+                      0.45,
+                      1.0,
+                      0.55
+                    ],
+                    "area": 0.05000000000000002,
+                    "importance": 0.8,
+                    "visual_complexity": 0.7,
+                    "layer": 3,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "描绘山脉的阴影部分，增强其立体感和与天空的对比效果。",
+                    "patch_plan": {
+                      "base_patches": 10,
+                      "detail_patches": 15,
+                      "texture_patches": 10,
+                      "reason": "山脉的阴影部分需要更细致的表现，以增强其立体感和与天空的对比。"
+                    },
+                    "patch_count": 35,
+                    "children": [
+                      {
+                        "id": "mountain_shadow_detail",
+                        "name": "mountain_shadow_detail",
+                        "semantic_type": "ground",
+                        "bbox": [
+                          0.5,
+                          0.45,
+                          1.0,
+                          0.55
+                        ],
+                        "area": 0.05000000000000002,
+                        "importance": 0.85,
+                        "visual_complexity": 0.8,
+                        "layer": 5,
+                        "suggested_primitives": [
+                          {
+                            "type": "path",
+                            "priority": 1.0
+                          }
+                        ],
+                        "description": "在山脉阴影区域添加细腻的纹理，突出山脉的立体感和层次感，使其看起来更加逼真。",
+                        "patch_plan": {
+                          "base_patches": 15,
+                          "detail_patches": 25,
+                          "texture_patches": 25,
+                          "reason": "需要补充山脉阴影区域的细腻纹理，增强山脉的立体感和层次感。"
+                        },
+                        "patch_count": 65,
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "mountain_range_texture",
+                    "name": "mountain_range_texture",
+                    "semantic_type": "ground",
+                    "bbox": [
+                      0.5,
+                      0.45,
+                      1.0,
+                      0.55
+                    ],
+                    "area": 0.05000000000000002,
+                    "importance": 0.8,
+                    "visual_complexity": 0.75,
+                    "layer": 5,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "在山脉整体区域添加细腻的纹理，突出山脉的质感和层次感，使其看起来更加逼真。",
+                    "patch_plan": {
+                      "base_patches": 10,
+                      "detail_patches": 20,
+                      "texture_patches": 20,
+                      "reason": "需要补充山脉整体的纹理，增强山脉的质感和层次感。"
+                    },
+                    "patch_count": 50,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sun",
+            "name": "sun",
+            "semantic_type": "sky",
+            "bbox": [
+              0.45,
+              0.4,
+              0.55,
+              0.45
+            ],
+            "area": 0.005000000000000001,
+            "importance": 0.7,
+            "visual_complexity": 0.3,
+            "layer": 2,
+            "suggested_primitives": [
+              {
+                "type": "ellipse",
+                "priority": 1.0
+              }
+            ],
+            "description": "The sun near the horizon, glowing brightly with a golden-yellow hue.",
+            "patch_plan": {
+              "base_patches": 1,
+              "detail_patches": 0,
+              "texture_patches": 0
+            },
+            "patch_count": 1,
+            "dominant_color": "#FFD700",
+            "color_palette": [
+              "#FFD700",
+              "#FFC300",
+              "#FFA500",
+              "#FFFFFF"
+            ],
+            "color_strategy": {
+              "base": "#FFD700",
+              "shadow": "#FFC300",
+              "highlight": "#FFA500",
+              "texture": "#FFFFFF"
+            },
+            "children": [
+              {
+                "id": "sunlight_rays",
+                "name": "sunlight_rays",
+                "semantic_type": "background",
+                "bbox": [
+                  0.45,
+                  0.4,
+                  0.55,
+                  0.45
+                ],
+                "area": 0.005000000000000001,
+                "importance": 0.9,
+                "visual_complexity": 0.7,
+                "layer": 2,
+                "suggested_primitives": [
+                  {
+                    "type": "path",
+                    "priority": 1.0
+                  }
+                ],
+                "description": "描绘太阳的光芒，增加其亮度和视觉冲击力",
+                "patch_plan": {
+                  "base_patches": 20,
+                  "detail_patches": 10,
+                  "texture_patches": 0,
+                  "reason": "需要描绘太阳的光芒，增加其亮度和视觉冲击力"
+                },
+                "patch_count": 30,
+                "children": [
+                  {
+                    "id": "ray_center",
+                    "name": "ray_center",
+                    "semantic_type": "background",
+                    "bbox": [
+                      0.4,
+                      0.35,
+                      0.6,
+                      0.45
+                    ],
+                    "area": 0.020000000000000004,
+                    "importance": 0.9,
+                    "visual_complexity": 0.8,
+                    "layer": 3,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "细化中心阳光射线的形态，增强其作为画面焦点的作用。",
+                    "patch_plan": {
+                      "base_patches": 15,
+                      "detail_patches": 20,
+                      "texture_patches": 10,
+                      "reason": "中心阳光射线需要更细致的表现，以突出其作为画面焦点的作用。"
+                    },
+                    "patch_count": 45,
+                    "children": []
+                  },
+                  {
+                    "id": "ray_center_detail",
+                    "name": "ray_center_detail",
+                    "semantic_type": "background",
+                    "bbox": [
+                      0.4,
+                      0.35,
+                      0.6,
+                      0.45
+                    ],
+                    "area": 0.020000000000000004,
+                    "importance": 0.95,
+                    "visual_complexity": 0.9,
+                    "layer": 4,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "在阳光中心区域添加更多精细的细节，表现光线的扩散和色彩的渐变，使阳光看起来更加耀眼和生动。",
+                    "patch_plan": {
+                      "base_patches": 20,
+                      "detail_patches": 30,
+                      "texture_patches": 10,
+                      "reason": "阳光中心区域需要更精细的细节，以表现光线的扩散和色彩的渐变，增强画面的视觉冲击力。"
+                    },
+                    "patch_count": 60,
+                    "children": []
+                  },
+                  {
+                    "id": "ray_center_texture",
+                    "name": "ray_center_texture",
+                    "semantic_type": "background",
+                    "bbox": [
+                      0.4,
+                      0.35,
+                      0.6,
+                      0.45
+                    ],
+                    "area": 0.020000000000000004,
+                    "importance": 0.95,
+                    "visual_complexity": 0.9,
+                    "layer": 5,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "在太阳光晕中心区域添加细腻的纹理，突出光线的扩散效果，并通过色彩渐变表现光晕的层次感。",
+                    "patch_plan": {
+                      "base_patches": 25,
+                      "detail_patches": 35,
+                      "texture_patches": 35,
+                      "reason": "需要补充太阳光晕区域的细腻纹理和色彩渐变，增强光芒的扩散感和层次感。"
+                    },
+                    "patch_count": 80,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "sun_glow",
+                "name": "sun_glow",
+                "semantic_type": "background",
+                "bbox": [
+                  0.45,
+                  0.4,
+                  0.55,
+                  0.45
+                ],
+                "area": 0.005000000000000001,
+                "importance": 0.95,
+                "visual_complexity": 0.9,
+                "layer": 5,
+                "suggested_primitives": [
+                  {
+                    "type": "path",
+                    "priority": 1.0
+                  }
+                ],
+                "description": "在太阳周围添加细腻的光晕纹理，突出阳光的扩散效果，并通过色彩渐变表现光晕的层次感。",
+                "patch_plan": {
+                  "base_patches": 25,
+                  "detail_patches": 35,
+                  "texture_patches": 35,
+                  "reason": "需要补充太阳周围的光晕纹理，增强阳光的扩散感和层次感。"
+                },
+                "patch_count": 80,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "wave_front",
+            "name": "wave_front",
+            "semantic_type": "ground",
+            "bbox": [
+              0.0,
+              0.65,
+              0.7,
+              0.75
+            ],
+            "area": 0.06999999999999998,
+            "importance": 0.9,
+            "visual_complexity": 0.8,
+            "layer": 3,
+            "suggested_primitives": [
+              {
+                "type": "path",
+                "priority": 1.0
+              }
+            ],
+            "description": "描绘前景波浪的清晰轮廓和光影变化，增强波浪的流动感和与沙滩的互动效果。",
+            "patch_plan": {
+              "base_patches": 15,
+              "detail_patches": 20,
+              "texture_patches": 10,
+              "reason": "前景波浪需要更清晰的轮廓和光影变化，以表现其流动感和与沙滩的互动。"
+            },
+            "patch_count": 45,
+            "children": [
+              {
+                "id": "wave_edge_highlight",
+                "name": "wave_edge_highlight",
+                "semantic_type": "ground",
+                "bbox": [
+                  0.0,
+                  0.65,
+                  0.7,
+                  0.75
+                ],
+                "area": 0.06999999999999998,
+                "importance": 0.9,
+                "visual_complexity": 0.85,
+                "layer": 4,
+                "suggested_primitives": [
+                  {
+                    "type": "path",
+                    "priority": 1.0
+                  }
+                ],
+                "description": "在波浪前端边缘添加高光细节，突出水波的光泽和动态效果，使波浪看起来更加真实。",
+                "patch_plan": {
+                  "base_patches": 10,
+                  "detail_patches": 20,
+                  "texture_patches": 10,
+                  "reason": "波浪前端边缘需要高光细节，以表现水波的光泽和动态感，增强画面的立体感。"
+                },
+                "patch_count": 40,
+                "children": [
+                  {
+                    "id": "wave_edge_highlight_detail",
+                    "name": "wave_edge_highlight_detail",
+                    "semantic_type": "ground",
+                    "bbox": [
+                      0.0,
+                      0.65,
+                      0.7,
+                      0.75
+                    ],
+                    "area": 0.06999999999999998,
+                    "importance": 0.9,
+                    "visual_complexity": 0.85,
+                    "layer": 5,
+                    "suggested_primitives": [
+                      {
+                        "type": "path",
+                        "priority": 1.0
+                      }
+                    ],
+                    "description": "在海浪边缘添加细腻的高光纹理，突出波浪的立体感和光泽，使其看起来更加逼真。",
+                    "patch_plan": {
+                      "base_patches": 15,
+                      "detail_patches": 25,
+                      "texture_patches": 25,
+                      "reason": "需要补充海浪边缘的高光细节，增强波浪的立体感和光泽感。"
+                    },
+                    "patch_count": 65,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "wave_front_foam",
+                "name": "wave_front_foam",
+                "semantic_type": "ground",
+                "bbox": [
+                  0.0,
+                  0.65,
+                  0.7,
+                  0.75
+                ],
+                "area": 0.06999999999999998,
+                "importance": 0.9,
+                "visual_complexity": 0.85,
+                "layer": 5,
+                "suggested_primitives": [
+                  {
+                    "type": "path",
+                    "priority": 1.0
+                  }
+                ],
+                "description": "在海浪前端添加细腻的白色泡沫纹理，模拟海浪拍打沙滩时产生的泡沫效果，增强画面的动感。",
+                "patch_plan": {
+                  "base_patches": 20,
+                  "detail_patches": 30,
+                  "texture_patches": 30,
+                  "reason": "需要补充海浪前端的泡沫质感，增强波浪的动态感和真实感。"
+                },
+                "patch_count": 80,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "wave_reflection",
+            "name": "wave_reflection",
+            "semantic_type": "ground",
+            "bbox": [
+              0.0,
+              0.75,
+              1.0,
+              0.85
+            ],
+            "area": 0.09999999999999998,
+            "importance": 0.9,
+            "visual_complexity": 0.8,
+            "layer": 3,
+            "suggested_primitives": [
+              {
+                "type": "path",
+                "priority": 1.0
+              }
+            ],
+            "description": "细化波浪在沙滩上的反射效果，增加画面的细腻感和整体和谐度。",
+            "patch_plan": {
+              "base_patches": 15,
+              "detail_patches": 20,
+              "texture_patches": 10,
+              "reason": "波浪在沙滩上的反射需要更细腻的表现，以增强画面的整体和谐感。"
+            },
+            "patch_count": 45,
+            "children": [
+              {
+                "id": "sand_reflection_detail",
+                "name": "sand_reflection_detail",
+                "semantic_type": "ground",
+                "bbox": [
+                  0.0,
+                  0.75,
+                  1.0,
+                  0.85
+                ],
+                "area": 0.09999999999999998,
+                "importance": 0.9,
+                "visual_complexity": 0.85,
+                "layer": 4,
+                "suggested_primitives": [
+                  {
+                    "type": "path",
+                    "priority": 1.0
+                  }
+                ],
+                "description": "在沙滩波浪反射区域添加更多细腻的细节，增强光线反射的真实感，使沙滩看起来更加湿润和有光泽。",
+                "patch_plan": {
+                  "base_patches": 15,
+                  "detail_patches": 25,
+                  "texture_patches": 10,
+                  "reason": "沙滩上的波浪反射区域需要更细腻的细节，以表现光线在湿润沙面上的复杂反射效果。"
+                },
+                "patch_count": 50,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "waves",
+        "name": "waves",
+        "semantic_type": "ground",
+        "bbox": [
+          0.0,
+          0.65,
+          1.0,
+          0.75
+        ],
+        "area": 0.09999999999999998,
+        "importance": 0.5,
+        "visual_complexity": 0.6,
+        "layer": 3,
+        "suggested_primitives": [
+          {
+            "type": "path",
+            "priority": 1.0
+          }
+        ],
+        "description": "Waves breaking on the shore, with white foam reflecting the sunset colors.",
+        "patch_plan": {
+          "base_patches": 1,
+          "detail_patches": 1,
+          "texture_patches": 1
+        },
+        "patch_count": 3,
+        "dominant_color": "#FFFFFF",
+        "color_palette": [
+          "#FFFFFF",
+          "#FFD700",
+          "#FF6B00",
+          "#000000"
+        ],
+        "color_strategy": {
+          "base": "#FFFFFF",
+          "shadow": "#FFD700",
+          "highlight": "#FF6B00",
+          "texture": "#000000"
+        },
+        "children": [
+          {
+            "id": "wave_form",
+            "name": "wave_form",
+            "semantic_type": "ground",
+            "bbox": [
+              0.0,
+              0.65,
+              1.0,
+              0.75
+            ],
+            "area": 0.09999999999999998,
+            "importance": 0.9,
+            "visual_complexity": 0.8,
+            "layer": 2,
+            "suggested_primitives": [
+              {
+                "type": "path",
+                "priority": 1.0
+              }
+            ],
+            "description": "描绘海浪的起伏形态，增加其动态感和层次感",
+            "patch_plan": {
+              "base_patches": 30,
+              "detail_patches": 20,
+              "texture_patches": 0,
+              "reason": "需要描绘海浪的起伏形态，增加其动态感"
+            },
+            "patch_count": 50,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "last_stage_plan": {
+    "stage": 5,
+    "analysis": "当前渲染图在天空云彩的纹理细节、太阳光晕的渐变层次、海浪边缘的泡沫质感以及沙滩反射的细腻光影上与原图存在差距，需要补充更多精细的纹理和高光阴影。",
+    "added": 11,
+    "skipped": 1
+  }
+}

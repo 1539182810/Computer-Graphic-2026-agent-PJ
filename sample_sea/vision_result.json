@@ -1,0 +1,484 @@
+{
+  "scene_type": "landscape",
+  "scene_summary": "A vibrant sunset over a beach with colorful sky, ocean waves, and reflective sand.",
+  "description": "A scenic beach landscape during sunset. The sky is filled with dramatic clouds illuminated by the setting sun, casting warm orange, red, and yellow hues. The ocean has gentle waves with white foam, reflecting the sky's colors. The wet sand in the foreground mirrors the sky and sun, creating a smooth gradient of warm tones. In the distance, silhouettes of mountains and coastal structures are visible under the colorful sky.",
+  "canvas": {
+    "width": 512,
+    "height": 512
+  },
+  "global_style": {
+    "color_style": "realistic",
+    "lighting": "strong",
+    "background": "complex",
+    "canvas_color": "#000000",
+    "background_color": "#000000"
+  },
+  "objects": [
+    {
+      "id": "sky",
+      "name": "sky",
+      "semantic_type": "sky",
+      "detail_stage": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        1.0,
+        0.4
+      ],
+      "approx_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        0.4
+      ],
+      "area_ratio": 0.4,
+      "importance": 0.8,
+      "visual_complexity": 0.9,
+      "description": "The upper portion of the image showing a sunset sky with scattered clouds illuminated by the sun.",
+      "dominant_color": "#FF6B00",
+      "color_palette": [
+        "#FF6B00",
+        "#FF3300",
+        "#FFD700",
+        "#0000FF"
+      ],
+      "color_strategy": {
+        "base": "#FF6B00",
+        "shadow": "#FF3300",
+        "highlight": "#FFD700",
+        "texture": "#0000FF"
+      },
+      "suggested_primitives": [
+        {
+          "type": "path",
+          "priority": 1.0
+        }
+      ],
+      "patch_plan": {
+        "base_patches": 1,
+        "detail_patches": 1,
+        "texture_patches": 1
+      },
+      "optimization_hint": {
+        "freeze_after_stage": false,
+        "allow_large_deformation": false,
+        "max_move_ratio": 0.05
+      }
+    },
+    {
+      "id": "sun",
+      "name": "sun",
+      "semantic_type": "sky",
+      "detail_stage": 2,
+      "bbox": [
+        0.45,
+        0.4,
+        0.55,
+        0.45
+      ],
+      "approx_bbox": [
+        0.45,
+        0.4,
+        0.55,
+        0.45
+      ],
+      "area_ratio": 0.01,
+      "importance": 0.7,
+      "visual_complexity": 0.3,
+      "description": "The sun near the horizon, glowing brightly with a golden-yellow hue.",
+      "dominant_color": "#FFD700",
+      "color_palette": [
+        "#FFD700",
+        "#FFC300",
+        "#FFA500",
+        "#FFFFFF"
+      ],
+      "color_strategy": {
+        "base": "#FFD700",
+        "shadow": "#FFC300",
+        "highlight": "#FFA500",
+        "texture": "#FFFFFF"
+      },
+      "suggested_primitives": [
+        {
+          "type": "ellipse",
+          "priority": 1.0
+        }
+      ],
+      "patch_plan": {
+        "base_patches": 1,
+        "detail_patches": 0,
+        "texture_patches": 0
+      },
+      "optimization_hint": {
+        "freeze_after_stage": false,
+        "allow_large_deformation": false,
+        "max_move_ratio": 0.05
+      }
+    },
+    {
+      "id": "clouds",
+      "name": "clouds",
+      "semantic_type": "sky",
+      "detail_stage": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        1.0,
+        0.4
+      ],
+      "approx_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        0.4
+      ],
+      "area_ratio": 0.4,
+      "importance": 0.7,
+      "visual_complexity": 0.8,
+      "description": "Clouds in the sky, illuminated by the sunset, displaying vibrant orange, red, and purple colors.",
+      "dominant_color": "#FF3300",
+      "color_palette": [
+        "#FF3300",
+        "#FF6B00",
+        "#FF0000",
+        "#8B008B"
+      ],
+      "color_strategy": {
+        "base": "#FF3300",
+        "shadow": "#FF6B00",
+        "highlight": "#FF0000",
+        "texture": "#8B008B"
+      },
+      "suggested_primitives": [
+        {
+          "type": "path",
+          "priority": 1.0
+        }
+      ],
+      "patch_plan": {
+        "base_patches": 1,
+        "detail_patches": 1,
+        "texture_patches": 1
+      },
+      "optimization_hint": {
+        "freeze_after_stage": false,
+        "allow_large_deformation": false,
+        "max_move_ratio": 0.05
+      }
+    },
+    {
+      "id": "ocean",
+      "name": "ocean",
+      "semantic_type": "ground",
+      "detail_stage": 2,
+      "bbox": [
+        0.0,
+        0.4,
+        1.0,
+        0.7
+      ],
+      "approx_bbox": [
+        0.0,
+        0.4,
+        1.0,
+        0.7
+      ],
+      "area_ratio": 0.3,
+      "importance": 0.6,
+      "visual_complexity": 0.7,
+      "description": "The ocean with gentle waves and white foam, reflecting the sunset colors.",
+      "dominant_color": "#003366",
+      "color_palette": [
+        "#003366",
+        "#0055AA",
+        "#0077CC",
+        "#FFFFFF"
+      ],
+      "color_strategy": {
+        "base": "#003366",
+        "shadow": "#0055AA",
+        "highlight": "#0077CC",
+        "texture": "#FFFFFF"
+      },
+      "suggested_primitives": [
+        {
+          "type": "path",
+          "priority": 1.0
+        }
+      ],
+      "patch_plan": {
+        "base_patches": 1,
+        "detail_patches": 1,
+        "texture_patches": 1
+      },
+      "optimization_hint": {
+        "freeze_after_stage": false,
+        "allow_large_deformation": false,
+        "max_move_ratio": 0.05
+      }
+    },
+    {
+      "id": "waves",
+      "name": "waves",
+      "semantic_type": "ground",
+      "detail_stage": 3,
+      "bbox": [
+        0.0,
+        0.65,
+        1.0,
+        0.75
+      ],
+      "approx_bbox": [
+        0.0,
+        0.65,
+        1.0,
+        0.75
+      ],
+      "area_ratio": 0.1,
+      "importance": 0.5,
+      "visual_complexity": 0.6,
+      "description": "Waves breaking on the shore, with white foam reflecting the sunset colors.",
+      "dominant_color": "#FFFFFF",
+      "color_palette": [
+        "#FFFFFF",
+        "#FFD700",
+        "#FF6B00",
+        "#000000"
+      ],
+      "color_strategy": {
+        "base": "#FFFFFF",
+        "shadow": "#FFD700",
+        "highlight": "#FF6B00",
+        "texture": "#000000"
+      },
+      "suggested_primitives": [
+        {
+          "type": "path",
+          "priority": 1.0
+        }
+      ],
+      "patch_plan": {
+        "base_patches": 1,
+        "detail_patches": 1,
+        "texture_patches": 1
+      },
+      "optimization_hint": {
+        "freeze_after_stage": false,
+        "allow_large_deformation": false,
+        "max_move_ratio": 0.05
+      }
+    },
+    {
+      "id": "sand",
+      "name": "sand",
+      "semantic_type": "ground",
+      "detail_stage": 3,
+      "bbox": [
+        0.0,
+        0.7,
+        1.0,
+        1.0
+      ],
+      "approx_bbox": [
+        0.0,
+        0.7,
+        1.0,
+        1.0
+      ],
+      "area_ratio": 0.3,
+      "importance": 0.6,
+      "visual_complexity": 0.7,
+      "description": "Wet sand reflecting the sunset colors, creating a smooth gradient from deep orange to light pink.",
+      "dominant_color": "#FF6B00",
+      "color_palette": [
+        "#FF6B00",
+        "#FF3300",
+        "#FFD700",
+        "#FFFFFF"
+      ],
+      "color_strategy": {
+        "base": "#FF6B00",
+        "shadow": "#FF3300",
+        "highlight": "#FFD700",
+        "texture": "#FFFFFF"
+      },
+      "suggested_primitives": [
+        {
+          "type": "path",
+          "priority": 1.0
+        }
+      ],
+      "patch_plan": {
+        "base_patches": 1,
+        "detail_patches": 1,
+        "texture_patches": 1
+      },
+      "optimization_hint": {
+        "freeze_after_stage": false,
+        "allow_large_deformation": false,
+        "max_move_ratio": 0.05
+      }
+    },
+    {
+      "id": "mountains",
+      "name": "mountains",
+      "semantic_type": "ground",
+      "detail_stage": 2,
+      "bbox": [
+        0.5,
+        0.45,
+        1.0,
+        0.55
+      ],
+      "approx_bbox": [
+        0.5,
+        0.45,
+        1.0,
+        0.55
+      ],
+      "area_ratio": 0.1,
+      "importance": 0.4,
+      "visual_complexity": 0.4,
+      "description": "Silhouettes of distant mountains under the colorful sky.",
+      "dominant_color": "#1E1E1E",
+      "color_palette": [
+        "#1E1E1E",
+        "#333333",
+        "#555555",
+        "#000000"
+      ],
+      "color_strategy": {
+        "base": "#1E1E1E",
+        "shadow": "#333333",
+        "highlight": "#555555",
+        "texture": "#000000"
+      },
+      "suggested_primitives": [
+        {
+          "type": "path",
+          "priority": 1.0
+        }
+      ],
+      "patch_plan": {
+        "base_patches": 1,
+        "detail_patches": 0,
+        "texture_patches": 0
+      },
+      "optimization_hint": {
+        "freeze_after_stage": false,
+        "allow_large_deformation": false,
+        "max_move_ratio": 0.05
+      }
+    },
+    {
+      "id": "coastline",
+      "name": "coastline",
+      "semantic_type": "ground",
+      "detail_stage": 3,
+      "bbox": [
+        0.0,
+        0.6,
+        1.0,
+        0.7
+      ],
+      "approx_bbox": [
+        0.0,
+        0.6,
+        1.0,
+        0.7
+      ],
+      "area_ratio": 0.1,
+      "importance": 0.5,
+      "visual_complexity": 0.5,
+      "description": "The shoreline where the ocean meets the sand, with gentle waves lapping at the edge.",
+      "dominant_color": "#000000",
+      "color_palette": [
+        "#000000",
+        "#333333",
+        "#666666",
+        "#FFFFFF"
+      ],
+      "color_strategy": {
+        "base": "#000000",
+        "shadow": "#333333",
+        "highlight": "#666666",
+        "texture": "#FFFFFF"
+      },
+      "suggested_primitives": [
+        {
+          "type": "path",
+          "priority": 1.0
+        }
+      ],
+      "patch_plan": {
+        "base_patches": 1,
+        "detail_patches": 1,
+        "texture_patches": 1
+      },
+      "optimization_hint": {
+        "freeze_after_stage": false,
+        "allow_large_deformation": false,
+        "max_move_ratio": 0.05
+      }
+    }
+  ],
+  "stages": [
+    {
+      "stage": 1,
+      "name": "large composition",
+      "goal": "draw large silhouettes and large color blocks for the sky, ocean, and sand.",
+      "target_regions": [
+        "sky",
+        "ocean",
+        "sand"
+      ],
+      "primitive_budget": 10
+    },
+    {
+      "stage": 2,
+      "name": "detailed sky and sun",
+      "goal": "add details to the clouds and define the sun's shape and glow.",
+      "target_regions": [
+        "sky",
+        "sun",
+        "clouds"
+      ],
+      "primitive_budget": 8
+    },
+    {
+      "stage": 3,
+      "name": "medium structures",
+      "goal": "add the coastline, waves, and distant mountains.",
+      "target_regions": [
+        "coastline",
+        "waves",
+        "mountains"
+      ],
+      "primitive_budget": 8
+    },
+    {
+      "stage": 4,
+      "name": "small details and textures",
+      "goal": "add texture to the sand reflection and subtle details to the waves and clouds.",
+      "target_regions": [
+        "sand",
+        "waves",
+        "clouds"
+      ],
+      "primitive_budget": 6
+    },
+    {
+      "stage": 5,
+      "name": "final touches",
+      "goal": "refine edges, add subtle highlights and shadows, and ensure smooth gradients.",
+      "target_regions": [
+        "all"
+      ],
+      "primitive_budget": 4
+    }
+  ],
+  "constraints": {},
+  "main_subjects": [],
+  "regions": []
+}

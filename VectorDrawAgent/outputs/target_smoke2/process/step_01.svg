@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg:svg xmlns:svg="http://www.w3.org/2000/svg" version="1.1" width="256" height="256">
+  <svg:defs />
+  <svg:g>
+    <svg:rect x="0.0" y="0.0" width="256.0" height="256.0" stroke-width="0.20000000298023224" fill="rgb(255, 246, 247)" opacity="1.0" id="image_00_background" drawing_step="先铺一层白色画布，避免透明背景干扰判断。" drawing_order="1" drawing_role="background" />
+  </svg:g>
+</svg:svg>

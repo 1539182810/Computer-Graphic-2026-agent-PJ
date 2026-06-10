@@ -1,0 +1,333 @@
+{
+  "scene_type": "animal",
+  "scene_summary": "A Weimaraner dog standing on green grass, wearing a chain collar and leash.",
+  "description": "A side profile of a sleek, light gray Weimaraner dog standing alert on a vibrant green grassy field. The dog has a smooth coat, floppy ears, and is wearing a silver chain collar with a matching leash attached. The lighting is natural and even, highlighting the dog's form against the lush background.",
+  "canvas": {
+    "width": 512,
+    "height": 512
+  },
+  "global_style": {
+    "color_style": "realistic",
+    "lighting": "soft",
+    "background": "simple",
+    "canvas_color": "#ffffff",
+    "background_color": "#006400"
+  },
+  "objects": [
+    {
+      "id": "dog_body",
+      "name": "Dog Body",
+      "semantic_type": "animal",
+      "detail_stage": 1,
+      "bbox": [
+        0.03,
+        0.15,
+        0.89,
+        0.88
+      ],
+      "approx_bbox": [
+        0.03,
+        0.15,
+        0.89,
+        0.88
+      ],
+      "area_ratio": 0.45,
+      "importance": 0.8,
+      "visual_complexity": 0.7,
+      "description": "The main body of the Weimaraner, including its legs, torso, and tail.",
+      "dominant_color": "#D2B48C",
+      "color_palette": [
+        "#D2B48C",
+        "#C1A880",
+        "#E0D8C8"
+      ],
+      "color_strategy": {
+        "base": "#D2B48C",
+        "shadow": "#C1A880",
+        "highlight": "#E0D8C8",
+        "texture": "#D2B48C"
+      },
+      "suggested_primitives": [
+        {
+          "type": "path",
+          "priority": 1.0
+        }
+      ],
+      "patch_plan": {
+        "base_patches": 5,
+        "detail_patches": 2,
+        "texture_patches": 1
+      },
+      "optimization_hint": {
+        "freeze_after_stage": false,
+        "allow_large_deformation": false,
+        "max_move_ratio": 0.05
+      }
+    },
+    {
+      "id": "dog_head",
+      "name": "Dog Head",
+      "semantic_type": "animal",
+      "detail_stage": 2,
+      "bbox": [
+        0.67,
+        0.1,
+        0.92,
+        0.35
+      ],
+      "approx_bbox": [
+        0.67,
+        0.1,
+        0.92,
+        0.35
+      ],
+      "area_ratio": 0.08,
+      "importance": 0.7,
+      "visual_complexity": 0.6,
+      "description": "The head of the Weimaraner, including its snout, eyes, and floppy ears.",
+      "dominant_color": "#D2B48C",
+      "color_palette": [
+        "#D2B48C",
+        "#C1A880",
+        "#E0D8C8"
+      ],
+      "color_strategy": {
+        "base": "#D2B48C",
+        "shadow": "#C1A880",
+        "highlight": "#E0D8C8",
+        "texture": "#D2B48C"
+      },
+      "suggested_primitives": [
+        {
+          "type": "path",
+          "priority": 1.0
+        }
+      ],
+      "patch_plan": {
+        "base_patches": 3,
+        "detail_patches": 1,
+        "texture_patches": 1
+      },
+      "optimization_hint": {
+        "freeze_after_stage": false,
+        "allow_large_deformation": false,
+        "max_move_ratio": 0.05
+      }
+    },
+    {
+      "id": "dog_leash",
+      "name": "Leash",
+      "semantic_type": "detail",
+      "detail_stage": 3,
+      "bbox": [
+        0.58,
+        0.0,
+        0.65,
+        0.15
+      ],
+      "approx_bbox": [
+        0.58,
+        0.0,
+        0.65,
+        0.15
+      ],
+      "area_ratio": 0.01,
+      "importance": 0.3,
+      "visual_complexity": 0.4,
+      "description": "The chain leash attached to the dog's collar.",
+      "dominant_color": "#A9A9A9",
+      "color_palette": [
+        "#A9A9A9",
+        "#808080",
+        "#C0C0C0"
+      ],
+      "color_strategy": {
+        "base": "#A9A9A9",
+        "shadow": "#808080",
+        "highlight": "#C0C0C0",
+        "texture": "#A9A9A9"
+      },
+      "suggested_primitives": [
+        {
+          "type": "path",
+          "priority": 1.0
+        }
+      ],
+      "patch_plan": {
+        "base_patches": 1,
+        "detail_patches": 1,
+        "texture_patches": 0
+      },
+      "optimization_hint": {
+        "freeze_after_stage": false,
+        "allow_large_deformation": false,
+        "max_move_ratio": 0.05
+      }
+    },
+    {
+      "id": "dog_collar",
+      "name": "Collar",
+      "semantic_type": "detail",
+      "detail_stage": 3,
+      "bbox": [
+        0.65,
+        0.2,
+        0.72,
+        0.25
+      ],
+      "approx_bbox": [
+        0.65,
+        0.2,
+        0.72,
+        0.25
+      ],
+      "area_ratio": 0.01,
+      "importance": 0.4,
+      "visual_complexity": 0.5,
+      "description": "The silver chain collar around the dog's neck.",
+      "dominant_color": "#A9A9A9",
+      "color_palette": [
+        "#A9A9A9",
+        "#808080",
+        "#C0C0C0"
+      ],
+      "color_strategy": {
+        "base": "#A9A9A9",
+        "shadow": "#808080",
+        "highlight": "#C0C0C0",
+        "texture": "#A9A9A9"
+      },
+      "suggested_primitives": [
+        {
+          "type": "path",
+          "priority": 1.0
+        }
+      ],
+      "patch_plan": {
+        "base_patches": 1,
+        "detail_patches": 1,
+        "texture_patches": 0
+      },
+      "optimization_hint": {
+        "freeze_after_stage": false,
+        "allow_large_deformation": false,
+        "max_move_ratio": 0.05
+      }
+    },
+    {
+      "id": "grass_background",
+      "name": "Grass",
+      "semantic_type": "ground",
+      "detail_stage": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "approx_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "area_ratio": 0.95,
+      "importance": 0.9,
+      "visual_complexity": 0.3,
+      "description": "The green grassy field beneath the dog.",
+      "dominant_color": "#006400",
+      "color_palette": [
+        "#006400",
+        "#228B22",
+        "#3CB371"
+      ],
+      "color_strategy": {
+        "base": "#006400",
+        "shadow": "#228B22",
+        "highlight": "#3CB371",
+        "texture": "#006400"
+      },
+      "suggested_primitives": [
+        {
+          "type": "rect",
+          "priority": 1.0
+        }
+      ],
+      "patch_plan": {
+        "base_patches": 1,
+        "detail_patches": 0,
+        "texture_patches": 1
+      },
+      "optimization_hint": {
+        "freeze_after_stage": true,
+        "allow_large_deformation": false,
+        "max_move_ratio": 0.01
+      }
+    }
+  ],
+  "stages": [
+    {
+      "stage": 1,
+      "name": "large composition",
+      "goal": "draw large silhouettes and large color blocks",
+      "target_regions": [
+        "dog_body",
+        "dog_head",
+        "grass_background"
+      ],
+      "primitive_budget": 10
+    },
+    {
+      "stage": 2,
+      "name": "main structure refinement",
+      "goal": "refine the main shapes and add basic details",
+      "target_regions": [
+        "dog_body",
+        "dog_head",
+        "dog_collar",
+        "dog_leash"
+      ],
+      "primitive_budget": 8
+    },
+    {
+      "stage": 3,
+      "name": "detail addition",
+      "goal": "add finer details and define textures",
+      "target_regions": [
+        "dog_body",
+        "dog_head",
+        "dog_collar",
+        "dog_leash"
+      ],
+      "primitive_budget": 6
+    },
+    {
+      "stage": 4,
+      "name": "shading and highlights",
+      "goal": "apply shading and highlights to create depth",
+      "target_regions": [
+        "dog_body",
+        "dog_head",
+        "dog_collar",
+        "dog_leash"
+      ],
+      "primitive_budget": 4
+    },
+    {
+      "stage": 5,
+      "name": "final touches",
+      "goal": "add final texture and refine edges",
+      "target_regions": [
+        "dog_body",
+        "dog_head",
+        "dog_collar",
+        "dog_leash",
+        "grass_background"
+      ],
+      "primitive_budget": 2
+    }
+  ],
+  "constraints": {},
+  "main_subjects": [],
+  "regions": []
+}

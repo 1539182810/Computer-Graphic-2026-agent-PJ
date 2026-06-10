@@ -1,0 +1,240 @@
+{
+  "scene_summary": "A Weimaraner dog standing on green grass, wearing a chain collar and leash.",
+  "global_style": {
+    "color_style": "realistic",
+    "lighting": "soft",
+    "background": "simple",
+    "canvas_color": "#ffffff",
+    "background_color": "#006400"
+  },
+  "constraints": {},
+  "statistics": {
+    "total_objects": 5,
+    "layer_distribution": {
+      "1": 2,
+      "2": 1,
+      "3": 2,
+      "4": 0,
+      "5": 0
+    }
+  },
+  "strategy": {
+    "painting_mode": "progressive_layered_vector_painting",
+    "rule": "early layers build composition, later layers add details",
+    "use_freeze": true,
+    "use_preserve_loss": true,
+    "use_region_constraint": true,
+    "use_mask_loss": true,
+    "use_add_primitive": true
+  },
+  "layers": [
+    {
+      "stage": 1,
+      "name": "background_blocking",
+      "description": "天空、地面、大色块背景",
+      "freeze_after_stage": true,
+      "max_move": 0.02,
+      "objects": [
+        {
+          "id": "dog_body",
+          "name": "Dog Body",
+          "semantic_type": "animal",
+          "importance": 0.8,
+          "visual_complexity": 0.7,
+          "bbox": [
+            0.03,
+            0.15,
+            0.89,
+            0.88
+          ],
+          "description": "The main body of the Weimaraner, including its legs, torso, and tail.",
+          "selected_primitive": {
+            "type": "path",
+            "priority": 1.0
+          },
+          "primitive_candidates": [
+            {
+              "type": "path",
+              "priority": 1.0
+            }
+          ],
+          "detail_stage": 1,
+          "optimization": {
+            "allow_geometry_update": false,
+            "allow_color_update": true,
+            "freeze_after_stage": false,
+            "allow_large_deformation": false,
+            "max_move": 0.05,
+            "preserve_shape": true
+          }
+        },
+        {
+          "id": "grass_background",
+          "name": "Grass",
+          "semantic_type": "ground",
+          "importance": 0.9,
+          "visual_complexity": 0.3,
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "description": "The green grassy field beneath the dog.",
+          "selected_primitive": {
+            "type": "rect",
+            "priority": 1.0
+          },
+          "primitive_candidates": [
+            {
+              "type": "rect",
+              "priority": 1.0
+            }
+          ],
+          "detail_stage": 1,
+          "optimization": {
+            "allow_geometry_update": false,
+            "allow_color_update": true,
+            "freeze_after_stage": true,
+            "allow_large_deformation": false,
+            "max_move": 0.01,
+            "preserve_shape": true
+          }
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "name": "main_structure",
+      "description": "主体大结构",
+      "freeze_after_stage": true,
+      "max_move": 0.03,
+      "objects": [
+        {
+          "id": "dog_head",
+          "name": "Dog Head",
+          "semantic_type": "animal",
+          "importance": 0.7,
+          "visual_complexity": 0.6,
+          "bbox": [
+            0.67,
+            0.1,
+            0.92,
+            0.35
+          ],
+          "description": "The head of the Weimaraner, including its snout, eyes, and floppy ears.",
+          "selected_primitive": {
+            "type": "path",
+            "priority": 1.0
+          },
+          "primitive_candidates": [
+            {
+              "type": "path",
+              "priority": 1.0
+            }
+          ],
+          "detail_stage": 2,
+          "optimization": {
+            "allow_geometry_update": false,
+            "allow_color_update": true,
+            "freeze_after_stage": false,
+            "allow_large_deformation": false,
+            "max_move": 0.05,
+            "preserve_shape": true
+          }
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "name": "secondary_structure",
+      "description": "中等结构",
+      "freeze_after_stage": true,
+      "max_move": 0.04,
+      "objects": [
+        {
+          "id": "dog_leash",
+          "name": "Leash",
+          "semantic_type": "detail",
+          "importance": 0.3,
+          "visual_complexity": 0.4,
+          "bbox": [
+            0.58,
+            0.0,
+            0.65,
+            0.15
+          ],
+          "description": "The chain leash attached to the dog's collar.",
+          "selected_primitive": {
+            "type": "path",
+            "priority": 1.0
+          },
+          "primitive_candidates": [
+            {
+              "type": "path",
+              "priority": 1.0
+            }
+          ],
+          "detail_stage": 3,
+          "optimization": {
+            "allow_geometry_update": true,
+            "allow_color_update": true,
+            "freeze_after_stage": false,
+            "allow_large_deformation": false,
+            "max_move": 0.05,
+            "preserve_shape": false
+          }
+        },
+        {
+          "id": "dog_collar",
+          "name": "Collar",
+          "semantic_type": "detail",
+          "importance": 0.4,
+          "visual_complexity": 0.5,
+          "bbox": [
+            0.65,
+            0.2,
+            0.72,
+            0.25
+          ],
+          "description": "The silver chain collar around the dog's neck.",
+          "selected_primitive": {
+            "type": "path",
+            "priority": 1.0
+          },
+          "primitive_candidates": [
+            {
+              "type": "path",
+              "priority": 1.0
+            }
+          ],
+          "detail_stage": 3,
+          "optimization": {
+            "allow_geometry_update": true,
+            "allow_color_update": true,
+            "freeze_after_stage": false,
+            "allow_large_deformation": false,
+            "max_move": 0.05,
+            "preserve_shape": false
+          }
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "name": "details",
+      "description": "五官、边缘线、局部细节",
+      "freeze_after_stage": false,
+      "max_move": 0.06,
+      "objects": []
+    },
+    {
+      "stage": 5,
+      "name": "brush_texture",
+      "description": "笔触、高光、阴影、纹理",
+      "freeze_after_stage": false,
+      "max_move": 0.1,
+      "objects": []
+    }
+  ]
+}

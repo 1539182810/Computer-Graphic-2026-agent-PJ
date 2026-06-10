@@ -1,0 +1,14 @@
+{
+  "total_shapes": 29,
+  "layer_distribution": {
+    "0": 1,
+    "1": 4,
+    "2": 12,
+    "3": 12
+  },
+  "semantic_distribution": {
+    "canvas": 1,
+    "sky": 10,
+    "ground": 18
+  }
+}

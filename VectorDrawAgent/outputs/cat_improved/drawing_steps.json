@@ -1,0 +1,134 @@
+[
+  {
+    "element_id": "cat_00_background",
+    "order": 1,
+    "role": "background",
+    "text": "先铺一层温暖的浅色背景，让后面的轮廓更清楚。"
+  },
+  {
+    "element_id": "cat_01_head",
+    "order": 2,
+    "role": "head",
+    "text": "用一个横向椭圆画出猫脸的主体轮廓。"
+  },
+  {
+    "element_id": "cat_02_body",
+    "order": 3,
+    "role": "body",
+    "text": "在下方补一个柔软的身体，让形象不只停留在头像。"
+  },
+  {
+    "element_id": "cat_03_left_ear",
+    "order": 4,
+    "role": "left_ear",
+    "text": "在左上方画尖耳朵，先建立猫的典型轮廓。"
+  },
+  {
+    "element_id": "cat_04_right_ear",
+    "order": 5,
+    "role": "right_ear",
+    "text": "在右上方画另一只耳朵，保持左右平衡。"
+  },
+  {
+    "element_id": "cat_05_left_inner_ear",
+    "order": 6,
+    "role": "left_inner_ear",
+    "text": "给左耳加一块浅粉内耳，增加层次。"
+  },
+  {
+    "element_id": "cat_06_right_inner_ear",
+    "order": 7,
+    "role": "right_inner_ear",
+    "text": "给右耳加一块浅粉内耳，和左侧呼应。"
+  },
+  {
+    "element_id": "cat_07_left_eye",
+    "order": 8,
+    "role": "left_eye",
+    "text": "点上左眼，表情开始出现。"
+  },
+  {
+    "element_id": "cat_08_right_eye",
+    "order": 9,
+    "role": "right_eye",
+    "text": "点上右眼，让视线稳定。"
+  },
+  {
+    "element_id": "cat_09_left_eye_highlight",
+    "order": 10,
+    "role": "left_eye_highlight",
+    "text": "在左眼留一个小高光，让眼睛更有神。"
+  },
+  {
+    "element_id": "cat_10_right_eye_highlight",
+    "order": 11,
+    "role": "right_eye_highlight",
+    "text": "在右眼也留出高光，保持一致。"
+  },
+  {
+    "element_id": "cat_11_nose",
+    "order": 12,
+    "role": "nose",
+    "text": "在脸中央画一个小三角鼻子。"
+  },
+  {
+    "element_id": "cat_12_mouth",
+    "order": 13,
+    "role": "mouth",
+    "text": "从鼻子向下画两段弯曲的嘴线。"
+  },
+  {
+    "element_id": "cat_13_left_whisker_top",
+    "order": 14,
+    "role": "left_whisker_top",
+    "text": "从左脸颊向外画上方胡须。"
+  },
+  {
+    "element_id": "cat_14_left_whisker_mid",
+    "order": 15,
+    "role": "left_whisker_mid",
+    "text": "从左脸颊向外画中间胡须。"
+  },
+  {
+    "element_id": "cat_15_left_whisker_bottom",
+    "order": 16,
+    "role": "left_whisker_bottom",
+    "text": "从左脸颊向外画下方胡须。"
+  },
+  {
+    "element_id": "cat_16_right_whisker_top",
+    "order": 17,
+    "role": "right_whisker_top",
+    "text": "从右脸颊向外画上方胡须。"
+  },
+  {
+    "element_id": "cat_17_right_whisker_mid",
+    "order": 18,
+    "role": "right_whisker_mid",
+    "text": "从右脸颊向外画中间胡须。"
+  },
+  {
+    "element_id": "cat_18_right_whisker_bottom",
+    "order": 19,
+    "role": "right_whisker_bottom",
+    "text": "从右脸颊向外画下方胡须。"
+  },
+  {
+    "element_id": "cat_19_left_forehead_stripe",
+    "order": 20,
+    "role": "left_forehead_stripe",
+    "text": "最后在额头画一条短纹理，增加猫咪特征。"
+  },
+  {
+    "element_id": "cat_20_middle_forehead_stripe",
+    "order": 21,
+    "role": "middle_forehead_stripe",
+    "text": "再画中间的短纹理，让额头更有节奏。"
+  },
+  {
+    "element_id": "cat_21_right_forehead_stripe",
+    "order": 22,
+    "role": "right_forehead_stripe",
+    "text": "补上右侧短纹理，完成整体表情。"
+  }
+]

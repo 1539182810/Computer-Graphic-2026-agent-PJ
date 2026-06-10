@@ -1,0 +1,308 @@
+{
+  "scene_summary": "A close-up view of lily of the valley flowers with green leaves in a natural setting.",
+  "global_style": {
+    "color_style": "realistic",
+    "lighting": "soft",
+    "background": "complex",
+    "canvas_color": "#ffffff",
+    "background_color": "#e8f5e9"
+  },
+  "constraints": {},
+  "statistics": {
+    "total_objects": 7,
+    "layer_distribution": {
+      "1": 1,
+      "2": 2,
+      "3": 1,
+      "4": 1,
+      "5": 2
+    }
+  },
+  "strategy": {
+    "painting_mode": "progressive_layered_vector_painting",
+    "rule": "early layers build composition, later layers add details",
+    "use_freeze": true,
+    "use_preserve_loss": true,
+    "use_region_constraint": true,
+    "use_mask_loss": true,
+    "use_add_primitive": true
+  },
+  "layers": [
+    {
+      "stage": 1,
+      "name": "background_blocking",
+      "description": "天空、地面、大色块背景",
+      "freeze_after_stage": true,
+      "max_move": 0.02,
+      "objects": [
+        {
+          "id": "background_blur",
+          "name": "blurred green background",
+          "semantic_type": "background",
+          "importance": 0.5,
+          "visual_complexity": 0.3,
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "description": "A soft-focus background of green foliage, creating depth and isolating the main subject.",
+          "selected_primitive": {
+            "type": "rect",
+            "priority": 1.0
+          },
+          "primitive_candidates": [
+            {
+              "type": "rect",
+              "priority": 1.0
+            }
+          ],
+          "detail_stage": 1,
+          "optimization": {
+            "allow_geometry_update": false,
+            "allow_color_update": true,
+            "freeze_after_stage": true,
+            "allow_large_deformation": false,
+            "max_move": 0.05,
+            "preserve_shape": true
+          }
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "name": "main_structure",
+      "description": "主体大结构",
+      "freeze_after_stage": true,
+      "max_move": 0.03,
+      "objects": [
+        {
+          "id": "leaf_large_1",
+          "name": "large green leaf",
+          "semantic_type": "background",
+          "importance": 0.9,
+          "visual_complexity": 0.6,
+          "bbox": [
+            0.0,
+            0.0,
+            0.5,
+            0.45
+          ],
+          "description": "A large, vibrant green leaf occupying the upper left portion of the image, providing a strong contrast to the white flowers.",
+          "selected_primitive": {
+            "type": "path",
+            "priority": 1.0
+          },
+          "primitive_candidates": [
+            {
+              "type": "path",
+              "priority": 1.0
+            }
+          ],
+          "detail_stage": 2,
+          "optimization": {
+            "allow_geometry_update": false,
+            "allow_color_update": true,
+            "freeze_after_stage": false,
+            "allow_large_deformation": false,
+            "max_move": 0.05,
+            "preserve_shape": true
+          }
+        },
+        {
+          "id": "leaf_large_2",
+          "name": "secondary large green leaf",
+          "semantic_type": "background",
+          "importance": 0.85,
+          "visual_complexity": 0.6,
+          "bbox": [
+            0.35,
+            0.55,
+            1.0,
+            0.95
+          ],
+          "description": "A large green leaf in the lower right, partially framing the flowers and adding depth to the composition.",
+          "selected_primitive": {
+            "type": "path",
+            "priority": 1.0
+          },
+          "primitive_candidates": [
+            {
+              "type": "path",
+              "priority": 1.0
+            }
+          ],
+          "detail_stage": 2,
+          "optimization": {
+            "allow_geometry_update": false,
+            "allow_color_update": true,
+            "freeze_after_stage": false,
+            "allow_large_deformation": false,
+            "max_move": 0.05,
+            "preserve_shape": true
+          }
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "name": "secondary_structure",
+      "description": "中等结构",
+      "freeze_after_stage": true,
+      "max_move": 0.04,
+      "objects": [
+        {
+          "id": "stem_main",
+          "name": "main flower stem",
+          "semantic_type": "detail",
+          "importance": 0.7,
+          "visual_complexity": 0.7,
+          "bbox": [
+            0.33,
+            0.3,
+            0.65,
+            0.75
+          ],
+          "description": "The central green stem supporting the main flower bells, with a smooth texture and slight curvature.",
+          "selected_primitive": {
+            "type": "path",
+            "priority": 1.0
+          },
+          "primitive_candidates": [
+            {
+              "type": "path",
+              "priority": 1.0
+            }
+          ],
+          "detail_stage": 3,
+          "optimization": {
+            "allow_geometry_update": true,
+            "allow_color_update": true,
+            "freeze_after_stage": false,
+            "allow_large_deformation": false,
+            "max_move": 0.05,
+            "preserve_shape": false
+          }
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "name": "details",
+      "description": "五官、边缘线、局部细节",
+      "freeze_after_stage": false,
+      "max_move": 0.06,
+      "objects": [
+        {
+          "id": "flower_bud_1",
+          "name": "closed flower bud",
+          "semantic_type": "detail",
+          "importance": 0.6,
+          "visual_complexity": 0.7,
+          "bbox": [
+            0.27,
+            0.38,
+            0.36,
+            0.47
+          ],
+          "description": "A small, unopened greenish-white flower bud on a stem.",
+          "selected_primitive": {
+            "type": "ellipse",
+            "priority": 1.0
+          },
+          "primitive_candidates": [
+            {
+              "type": "ellipse",
+              "priority": 1.0
+            }
+          ],
+          "detail_stage": 4,
+          "optimization": {
+            "allow_geometry_update": true,
+            "allow_color_update": true,
+            "freeze_after_stage": false,
+            "allow_large_deformation": false,
+            "max_move": 0.05,
+            "preserve_shape": false
+          }
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "name": "brush_texture",
+      "description": "笔触、高光、阴影、纹理",
+      "freeze_after_stage": false,
+      "max_move": 0.1,
+      "objects": [
+        {
+          "id": "flower_bell_1",
+          "name": "main flower bell",
+          "semantic_type": "detail",
+          "importance": 0.8,
+          "visual_complexity": 0.9,
+          "bbox": [
+            0.34,
+            0.46,
+            0.47,
+            0.58
+          ],
+          "description": "The main white bell-shaped flower, showing fine petal texture and slight shadowing to give depth.",
+          "selected_primitive": {
+            "type": "path",
+            "priority": 1.0
+          },
+          "primitive_candidates": [
+            {
+              "type": "path",
+              "priority": 1.0
+            }
+          ],
+          "detail_stage": 5,
+          "optimization": {
+            "allow_geometry_update": true,
+            "allow_color_update": true,
+            "freeze_after_stage": false,
+            "allow_large_deformation": false,
+            "max_move": 0.05,
+            "preserve_shape": false
+          }
+        },
+        {
+          "id": "flower_bell_2",
+          "name": "secondary flower bell",
+          "semantic_type": "detail",
+          "importance": 0.75,
+          "visual_complexity": 0.9,
+          "bbox": [
+            0.48,
+            0.58,
+            0.61,
+            0.71
+          ],
+          "description": "Another prominent white flower bell, slightly smaller than the main one, with similar petal structure and shading.",
+          "selected_primitive": {
+            "type": "path",
+            "priority": 1.0
+          },
+          "primitive_candidates": [
+            {
+              "type": "path",
+              "priority": 1.0
+            }
+          ],
+          "detail_stage": 5,
+          "optimization": {
+            "allow_geometry_update": true,
+            "allow_color_update": true,
+            "freeze_after_stage": false,
+            "allow_large_deformation": false,
+            "max_move": 0.05,
+            "preserve_shape": false
+          }
+        }
+      ]
+    }
+  ]
+}

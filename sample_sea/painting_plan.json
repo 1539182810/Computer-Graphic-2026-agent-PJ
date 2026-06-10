@@ -1,0 +1,339 @@
+{
+  "scene_summary": "A vibrant sunset over a beach with colorful sky, ocean waves, and reflective sand.",
+  "global_style": {
+    "color_style": "realistic",
+    "lighting": "strong",
+    "background": "complex",
+    "canvas_color": "#000000",
+    "background_color": "#000000"
+  },
+  "constraints": {},
+  "statistics": {
+    "total_objects": 8,
+    "layer_distribution": {
+      "1": 1,
+      "2": 4,
+      "3": 3,
+      "4": 0,
+      "5": 0
+    }
+  },
+  "strategy": {
+    "painting_mode": "progressive_layered_vector_painting",
+    "rule": "early layers build composition, later layers add details",
+    "use_freeze": true,
+    "use_preserve_loss": true,
+    "use_region_constraint": true,
+    "use_mask_loss": true,
+    "use_add_primitive": true
+  },
+  "layers": [
+    {
+      "stage": 1,
+      "name": "background_blocking",
+      "description": "天空、地面、大色块背景",
+      "freeze_after_stage": true,
+      "max_move": 0.02,
+      "objects": [
+        {
+          "id": "sky",
+          "name": "sky",
+          "semantic_type": "sky",
+          "importance": 0.8,
+          "visual_complexity": 0.9,
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            0.4
+          ],
+          "description": "The upper portion of the image showing a sunset sky with scattered clouds illuminated by the sun.",
+          "selected_primitive": {
+            "type": "path",
+            "priority": 1.0
+          },
+          "primitive_candidates": [
+            {
+              "type": "path",
+              "priority": 1.0
+            }
+          ],
+          "detail_stage": 1,
+          "optimization": {
+            "allow_geometry_update": false,
+            "allow_color_update": true,
+            "freeze_after_stage": false,
+            "allow_large_deformation": false,
+            "max_move": 0.05,
+            "preserve_shape": true
+          }
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "name": "main_structure",
+      "description": "主体大结构",
+      "freeze_after_stage": true,
+      "max_move": 0.03,
+      "objects": [
+        {
+          "id": "sun",
+          "name": "sun",
+          "semantic_type": "sky",
+          "importance": 0.7,
+          "visual_complexity": 0.3,
+          "bbox": [
+            0.45,
+            0.4,
+            0.55,
+            0.45
+          ],
+          "description": "The sun near the horizon, glowing brightly with a golden-yellow hue.",
+          "selected_primitive": {
+            "type": "ellipse",
+            "priority": 1.0
+          },
+          "primitive_candidates": [
+            {
+              "type": "ellipse",
+              "priority": 1.0
+            }
+          ],
+          "detail_stage": 2,
+          "optimization": {
+            "allow_geometry_update": false,
+            "allow_color_update": true,
+            "freeze_after_stage": false,
+            "allow_large_deformation": false,
+            "max_move": 0.05,
+            "preserve_shape": true
+          }
+        },
+        {
+          "id": "clouds",
+          "name": "clouds",
+          "semantic_type": "sky",
+          "importance": 0.7,
+          "visual_complexity": 0.8,
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            0.4
+          ],
+          "description": "Clouds in the sky, illuminated by the sunset, displaying vibrant orange, red, and purple colors.",
+          "selected_primitive": {
+            "type": "path",
+            "priority": 1.0
+          },
+          "primitive_candidates": [
+            {
+              "type": "path",
+              "priority": 1.0
+            }
+          ],
+          "detail_stage": 2,
+          "optimization": {
+            "allow_geometry_update": false,
+            "allow_color_update": true,
+            "freeze_after_stage": false,
+            "allow_large_deformation": false,
+            "max_move": 0.05,
+            "preserve_shape": true
+          }
+        },
+        {
+          "id": "ocean",
+          "name": "ocean",
+          "semantic_type": "ground",
+          "importance": 0.6,
+          "visual_complexity": 0.7,
+          "bbox": [
+            0.0,
+            0.4,
+            1.0,
+            0.7
+          ],
+          "description": "The ocean with gentle waves and white foam, reflecting the sunset colors.",
+          "selected_primitive": {
+            "type": "path",
+            "priority": 1.0
+          },
+          "primitive_candidates": [
+            {
+              "type": "path",
+              "priority": 1.0
+            }
+          ],
+          "detail_stage": 2,
+          "optimization": {
+            "allow_geometry_update": false,
+            "allow_color_update": true,
+            "freeze_after_stage": false,
+            "allow_large_deformation": false,
+            "max_move": 0.05,
+            "preserve_shape": true
+          }
+        },
+        {
+          "id": "mountains",
+          "name": "mountains",
+          "semantic_type": "ground",
+          "importance": 0.4,
+          "visual_complexity": 0.4,
+          "bbox": [
+            0.5,
+            0.45,
+            1.0,
+            0.55
+          ],
+          "description": "Silhouettes of distant mountains under the colorful sky.",
+          "selected_primitive": {
+            "type": "path",
+            "priority": 1.0
+          },
+          "primitive_candidates": [
+            {
+              "type": "path",
+              "priority": 1.0
+            }
+          ],
+          "detail_stage": 2,
+          "optimization": {
+            "allow_geometry_update": false,
+            "allow_color_update": true,
+            "freeze_after_stage": false,
+            "allow_large_deformation": false,
+            "max_move": 0.05,
+            "preserve_shape": true
+          }
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "name": "secondary_structure",
+      "description": "中等结构",
+      "freeze_after_stage": true,
+      "max_move": 0.04,
+      "objects": [
+        {
+          "id": "waves",
+          "name": "waves",
+          "semantic_type": "ground",
+          "importance": 0.5,
+          "visual_complexity": 0.6,
+          "bbox": [
+            0.0,
+            0.65,
+            1.0,
+            0.75
+          ],
+          "description": "Waves breaking on the shore, with white foam reflecting the sunset colors.",
+          "selected_primitive": {
+            "type": "path",
+            "priority": 1.0
+          },
+          "primitive_candidates": [
+            {
+              "type": "path",
+              "priority": 1.0
+            }
+          ],
+          "detail_stage": 3,
+          "optimization": {
+            "allow_geometry_update": true,
+            "allow_color_update": true,
+            "freeze_after_stage": false,
+            "allow_large_deformation": false,
+            "max_move": 0.05,
+            "preserve_shape": false
+          }
+        },
+        {
+          "id": "sand",
+          "name": "sand",
+          "semantic_type": "ground",
+          "importance": 0.6,
+          "visual_complexity": 0.7,
+          "bbox": [
+            0.0,
+            0.7,
+            1.0,
+            1.0
+          ],
+          "description": "Wet sand reflecting the sunset colors, creating a smooth gradient from deep orange to light pink.",
+          "selected_primitive": {
+            "type": "path",
+            "priority": 1.0
+          },
+          "primitive_candidates": [
+            {
+              "type": "path",
+              "priority": 1.0
+            }
+          ],
+          "detail_stage": 3,
+          "optimization": {
+            "allow_geometry_update": true,
+            "allow_color_update": true,
+            "freeze_after_stage": false,
+            "allow_large_deformation": false,
+            "max_move": 0.05,
+            "preserve_shape": false
+          }
+        },
+        {
+          "id": "coastline",
+          "name": "coastline",
+          "semantic_type": "ground",
+          "importance": 0.5,
+          "visual_complexity": 0.5,
+          "bbox": [
+            0.0,
+            0.6,
+            1.0,
+            0.7
+          ],
+          "description": "The shoreline where the ocean meets the sand, with gentle waves lapping at the edge.",
+          "selected_primitive": {
+            "type": "path",
+            "priority": 1.0
+          },
+          "primitive_candidates": [
+            {
+              "type": "path",
+              "priority": 1.0
+            }
+          ],
+          "detail_stage": 3,
+          "optimization": {
+            "allow_geometry_update": true,
+            "allow_color_update": true,
+            "freeze_after_stage": false,
+            "allow_large_deformation": false,
+            "max_move": 0.05,
+            "preserve_shape": false
+          }
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "name": "details",
+      "description": "五官、边缘线、局部细节",
+      "freeze_after_stage": false,
+      "max_move": 0.06,
+      "objects": []
+    },
+    {
+      "stage": 5,
+      "name": "brush_texture",
+      "description": "笔触、高光、阴影、纹理",
+      "freeze_after_stage": false,
+      "max_move": 0.1,
+      "objects": []
+    }
+  ]
+}

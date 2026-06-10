@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg:svg xmlns:svg="http://www.w3.org/2000/svg" version="1.1" width="256" height="256">
+  <svg:defs />
+  <svg:g>
+    <svg:ellipse cx="128.0" cy="148.0" rx="62.0" ry="48.0" stroke-width="2.0" fill="rgb(234, 183, 122)" opacity="1.0" id="cat_00_head" drawing_step="先画一个温暖的椭圆作为猫的脸部轮廓。" drawing_order="1" drawing_role="head" />
+    <svg:polygon points="82.0 118.0 98.0 64.0 128.0 112.0" stroke-width="2.0" fill="rgb(224, 158, 96)" opacity="1.0" id="cat_01_left_ear" drawing_step="在左上方加一个尖三角形，形成左耳。" drawing_order="2" drawing_role="left_ear" />
+    <svg:polygon points="128.0 112.0 158.0 64.0 174.0 118.0" stroke-width="2.0" fill="rgb(224, 158, 96)" opacity="1.0" id="cat_02_right_ear" drawing_step="在右上方加对称的尖三角形，形成右耳。" drawing_order="3" drawing_role="right_ear" />
+    <svg:circle r="8.0" cx="106.0" cy="142.0" stroke-width="2.0" fill="rgb(20, 17, 15)" opacity="1.0" id="cat_03_left_eye" drawing_step="点上左眼，让表情先出现。" drawing_order="4" drawing_role="left_eye" />
+    <svg:circle r="8.0" cx="150.0" cy="142.0" stroke-width="2.0" fill="rgb(20, 17, 15)" opacity="1.0" id="cat_04_right_eye" drawing_step="点上右眼，保持和左眼平衡。" drawing_order="5" drawing_role="right_eye" />
+    <svg:polygon points="122.0 159.0 134.0 159.0 128.0 168.0" stroke-width="2.0" fill="rgb(244, 114, 132)" opacity="1.0" id="cat_05_nose" drawing_step="在脸中央画一个小三角鼻子。" drawing_order="6" drawing_role="nose" />
+    <svg:path d="M 128.0 168.0 Q 118.0 180.0 106.0 174.0 Q 138.0 180.0 150.0 174.0" stroke-width="4.0" fill="none" stroke="rgb(25, 20, 17)" stroke-opacity="1.0" stroke-linecap="round" stroke-linejoin="round" id="cat_06_mouth" drawing_step="用两段柔和曲线画出猫嘴。" drawing_order="7" drawing_role="mouth" />
+    <svg:path d="M 96.0 156.0 L 58.0 146.0 L 96.0 160.0" stroke-width="3.0" fill="none" stroke="rgb(25, 20, 17)" stroke-opacity="1.0" stroke-linecap="round" stroke-linejoin="round" id="cat_07_upper_whiskers" drawing_step="从脸颊向外拉出左侧胡须线。" drawing_order="8" drawing_role="upper_whiskers" />
+    <svg:path d="M 160.0 156.0 L 198.0 146.0 L 160.0 160.0" stroke-width="3.0" fill="none" stroke="rgb(25, 20, 17)" stroke-opacity="1.0" stroke-linecap="round" stroke-linejoin="round" id="cat_08_upper_whiskers" drawing_step="从另一侧脸颊向外拉出右侧胡须线。" drawing_order="9" drawing_role="upper_whiskers" />
+    <svg:path d="M 96.0 172.0 L 58.0 162.0 L 96.0 176.0" stroke-width="3.0" fill="none" stroke="rgb(25, 20, 17)" stroke-opacity="1.0" stroke-linecap="round" stroke-linejoin="round" id="cat_09_lower_whiskers" drawing_step="从脸颊向外拉出左侧胡须线。" drawing_order="10" drawing_role="lower_whiskers" />
+    <svg:path d="M 160.0 172.0 L 198.0 162.0 L 160.0 176.0" stroke-width="3.0" fill="none" stroke="rgb(25, 20, 17)" stroke-opacity="1.0" stroke-linecap="round" stroke-linejoin="round" id="cat_10_lower_whiskers" drawing_step="从另一侧脸颊向外拉出右侧胡须线。" drawing_order="11" drawing_role="lower_whiskers" />
+  </svg:g>
+</svg:svg>
